@@ -24,6 +24,7 @@
 ## 4. The Mod List (Subject to Change)
 **Current Focus**: RevCraft: Ultimate (Fabric 1.21.1).
 *(If a task involves a mod not listed, Claude must research it before proceeding).*
+
 - "Limitless" Banners
 - 3d\-Skin\-Layers
 - ALICompat
@@ -149,6 +150,7 @@
 - Searchables
 - Sensible Stackables
 - Shield Fixes
+- Shield Lib
 - Shulker Box Tooltip
 - Simple Homing XP
 - Smooth Boot
@@ -165,6 +167,7 @@
 - Trimmed
 - Trinkets
 - Uncrafting Table
+- Universal Enchants
 - VanillaBackport
 - Walksy Lib
 - Waystones
