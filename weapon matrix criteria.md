@@ -1,43 +1,55 @@
-# RevCraft: Ultimate - Weapon Assignment Criteria
+# RevCraft: Ultimate – Weapon Assignment Criteria
 
-> **Document Status:** Core Design Document
+> **Document Status:** Core Design Document (Finalized)
 > **Scope:** Strictly RevCraft: Ultimate (Vanilla+ Perfected Sandbox).
-> **Purpose:** To ensure that every weapon added to the pack feels intentional, balanced, and deeply integrated into the game's progression. No weapon should be assigned to a metal based on guesswork. 
+> **Purpose:** To ensure that every weapon added to the pack feels intentional, balanced, and deeply integrated into the game's progression. No weapon should be assigned to a metal based on guesswork.
 
-To assign a weapon type to a specific metal, it must pass through a **Four-Criterion Filter**. If a metal fails even one of these criteria, it either gets a different weapon, or the combination is left to the Infuser Table.
+## 🕸️ The Core Progression Philosophy: Linear + Branched
+RevCraft: Ultimate does not use a purely linear progression (where Tier 4 is always mathematically better than Tier 3). Nor is it purely branched (where a wooden stick can be as good as a diamond sword if you build it right). 
+
+It uses a **Hybrid Progression**, modeled exactly after Mythic Metals:
+*   **Linear (The Ladder):** Higher-tier metals (Adamantite, Metallurgium, Celestium) have higher raw stat ceilings. A Tier 4 weapon will always have a higher potential damage output than a Tier 2 weapon.
+*   **Branched (The Web):** Metals within the *same tier* (e.g., Adamantite, Mythril, Orichalcum) are **lateral peers**. They share the same stat ceiling, but offer completely different quirks. The player chooses their path based on playstyle, not raw numbers.
+
+To assign a weapon type to a specific metal, it must pass through a **Four-Criterion Filter**. If a metal fails even one of these criteria, the combination is excluded, and the player must use the **Infuser Table** to apply that metal's quirk to a safer weapon base.
 
 ---
 
 ### 1. Thematic Resonance (The "Vibe")
 *Does the metal's lore, color palette, and real-world inspiration match the physical identity of the weapon?*
 
-*   **Example (Pass):** Steel and the Spear. Steel represents disciplined, industrial military might. The Spear represents structured infantry formations and reach. They belong together.
-*   **Example (Fail):** Steel and the Rapier. The Rapier is a finesse duelist's weapon for the nobility, not an industrial grunt. Steel feels too clunky for it.
-*   **Example (Pass):** Prometheum and the Rapier. Prometheum is the "living" jungle metal. Using it to deliver a toxic, venomous thrust (Poison) fits the "nature's thorns" theme perfectly.
+*   **Example (Pass):** Steel and the Spear. Steel represents disciplined, industrial military might. The Spear represents structured infantry formations.
+*   **Example (Fail):** Steel and the Rapier. The Rapier is a finesse duelist's weapon. Steel feels too clunky for it.
+*   **Example (Pass):** Prometheum and the Rapier. Prometheum is the "living" jungle metal. Using it to deliver a toxic, venomous thrust (Poison) fits the "nature's thorns" theme.
 
 ### 2. Philosophic Resonance (The Playstyle)
 *What does the metal represent emotionally or tactically, and does it match the weapon's combat loop?*
 
-*   **Example (Pass):** Osmium and the Spear. Osmium is the "Immovable Object" (Knockback Resistance). The Spear is about holding your ground and controlling space. Philosophically, they are the same: "You will not push me back."
-*   **Example (Fail):** Carmot and the Spear. Carmot is about Lifesteal and sustain (getting in the thick of it to heal). The Spear is about keeping enemies far away. Philosophically, they contradict each other—if you are using the spear correctly, you don't need the lifesteal.
-*   **Example (Pass):** Wemmbu / Banglum and the Mace. Banglum is explosive chaos. The Mace is a kinetic, high-impact slam. It represents pure, unadulterated aggression.
+*   **Example (Pass):** Osmium and the Spear. Osmium is the "Immovable Object" (Knockback Resistance). The Spear is about holding your ground and controlling space. 
+*   **Example (Fail):** Carmot and the Spear. Carmot is about Lifesteal and sustain (getting close). The Spear is about keeping enemies far away. Philosophically, they contradict each other.
+*   **Example (Pass):** Banglum and the Mace. Banglum is explosive chaos. The Mace is a kinetic, high-impact slam. Pure aggression.
 
 ### 3. Technical Resonance (The Quirk)
 *Do the metal's innate modded abilities actually synergize with the weapon's hitbox and mechanics?*
 
-*   **Example (Pass):** Palladium and the Spear. Palladium applies Heat/Combustion (which bypasses Fire Resistance). A Spear lets you apply these stacks safely from 4.5 blocks away. The quirk is perfectly amplified by the weapon.
-*   **Example (Fail):** Adamantite and the Spear. We initially thought about this, but Adamantite has the highest raw damage. Giving a high-damage, armor-shredding quirk to a weapon with 4.5 blocks of reach makes it mathematically unbeatable in PvP.
+*   **Example (Pass):** Palladium and the Spear. Palladium applies Heat/Combustion. A Spear lets you apply these stacks safely from 4.5 blocks away.
+*   **Example (Fail):** Adamantite and the Rapier. Adamantite's Armor Shred combined with the Rapier's 2.2 attack speed would break the DPS cap and destroy tanks in two seconds.
 *   **Example (Pass):** Star Silver and the Mace. Star Silver negates fall damage. The Mace scales damage with fall distance. The quirk enables the weapon's core mechanic.
 
-### 4. Base Stats Criterion (The Mathematics)
-*Does the metal's raw damage and durability scale properly with the weapon's attack speed and reach?*
+### 4. Base Stats & Combat Geometry (The Mathematics)
+*How do the metal's raw numbers interact with the weapon's specific physics (Reach, Speed, or AoE), and how do we prevent stat inflation?*
 
-*   **The Golden Rule:** High base damage metals (Adamantite, Metallurgium) must get **slow weapons** (Maces, Battle Axes, Greathammers). Low/Mid base damage metals (Aquarium, Bronze, Prometheum) should get **fast weapons** (Rapiers, Katanas, Twinblades).
-*   **The Reach Factor:** Reach (Spears) is the most powerful stat in Minecraft PvP. High-tier damage metals *cannot* have Spears, or players will one-shot from complete safety.
-*   **The DPS Cap:** A Rapier has a 2.2 attack speed. If you give it a high-damage metal, its DPS will eclipse a Sword. The base damage of a Rapier must be artificially capped or adjusted in the code to maintain the "fast but weak" identity.
-*   **Example (Pass):** Aquarium and the Rapier. Aquarium has lower base stats, but its underwater speed makes up for it. A high-speed weapon for a high-speed playstyle.
-*   **Example (Fail):** Metallurgium and the Spear. The highest single-hit damage in the game combined with the longest reach in the game. This completely breaks the progression ladder.
+This is the ultimate mathematical filter. A weapon is a delivery system for stats, and every weapon type has a different "Geometry." If the metal's stats break the geometry of the weapon, the combination is excluded.
+
+*   **The Tier Ceiling Rule (No Cross-Tier Power Creep):** A weapon class cannot artificially elevate a metal to a higher tier. **A Tier 2 Aquarium Rapier must never out-damage a Tier 3 Tidesinger Sword or a Tier 4 Adamantite Spear.** The weapon class determines *how* the damage is delivered (speed, reach, AoE), but the metal's native tier determines the *stat ceiling*. 
+*   **Metal Dictates Speed, Class Dictates Reach:** A weapon's hitbox (e.g., Spear = 4.5 blocks, Mace = 2.5 blocks) is fixed by its class. But its swing speed is dictated by the metal. Bronze makes a fast Mace; Metallurgium makes a slow, heavy Mace.
+*   **The Reach Penalty:** Reach is the most powerful stat in PvP. Giving a 4.5-block Reach weapon to the absolute highest-damage metal in the game (**Metallurgium**) creates a mathematically unkillable god-weapon. High-outlier damage metals are restricted to short-reach, high-commitment weapons.
+*   **The DPS Cap (The Code Limit):** Fast weapons multiply base damage through attack speed. To prevent them from eclipsing slower weapons (and breaking the game's tick-rate), their base damage must be artificially capped in the code based on the metal's tier. 
+*   **The Efficiency V Expansion (The Friction-Reducer):** Efficiency is allowed on all weapons to increase attack speed. Fast weapons (Rapiers) hit a hard speed cap quickly to prevent tick-desyncs, while slow weapons (Metallurgium Maces) benefit massively, allowing players to grind for Efficiency V to make their heavy weapons feel responsive.
+
+**Example (Pass - Utility over Stats):** Aquarium and the Rapier. The Aquarium Rapier's base damage is capped at the Tier 2 ceiling. It does not out-damage higher-tier weapons. However, its unique water speed/vision makes it the absolute best weapon *in the ocean*, without breaking the ladder.
+**Example (Fail - Stat Inflation):** A Tier 2 metal getting a high-speed weapon and having its base damage buffed to match a Tier 4 metal. 
 
 ---
 **Conclusion:** 
-If a metal and weapon combination fails the **Base Stats** or **Technical Resonance** tests, the quirk should not be forced onto the weapon. Instead, the player should be encouraged to use the **Infuser Table** to put that metal's quirk onto a weapon with a better base foundation.
+If a metal and weapon combination fails the **Base Stats & Combat Geometry** test, the quirk must not be forced onto the weapon. The player must use the Infuser Table to put that metal's quirk onto a weapon with a safer geometry. *Everything has a place; not everything belongs to everything.*
