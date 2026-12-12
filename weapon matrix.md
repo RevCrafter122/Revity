@@ -2,6 +2,7 @@
 
 > **Document Status:** Active Draft (Alpha Phase)
 > **Scope:** RevCraft: Ultimate (Vanilla+ Perfected Sandbox) ONLY. 
+> **The Legendary Upgrade Rule:** If a base metal gets a weapon class, its legendary counterpart inherits that weapon class, retaining the Primary Quirk but upgrading the Secondary Base Stat to reflect its higher tier status.
 
 ---
 
@@ -26,23 +27,25 @@
 
 ## 2. Weapons
 
-> **Current Phase:** Alpha. Only baseline weapons and confirmed matrices are active.
+> **Current Phase:** Alpha. Baseline weapons and confirmed matrices are active.
 > **Alpha Rule:** Every metal gets a **Vanilla Sword** as a baseline. Additional weapons are assigned per class using the Four-Criterion Filter.
 
-### 2.1 The Mace Matrix (Locked)
+### 2.1 The Universal Baseline: Vanilla Swords
+Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla Sword**. This is the "glue" of the combat system. Players will constantly hot-swap between their Sword and their specialized weapon. Swords provide the reliable, sweeping-edge AoE damage that anchors a player's loadout.
 
+### 2.2 The Mace Matrix (Locked)
 *The Mace is a kinetic, burst-damage weapon. It favors momentum, weight, and a single devastating blow.*
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
 | :--- | :--- | :--- | :--- | :--- |
 | **Bronze** | Early | (None) | +Attack Speed | **The Fast Brawler.** A fast, spammy mace for early-game grinding. Blocky 3D model. |
 | **Banglum** | Mid | Concussive Explosions | +Knockback | **The Explosive.** Applies Sticky Charges or Concussive Breaks on impact. Pure chaos. |
+| **Legendary Banglum** | Late | Massive Explosions | +Explosion Yield | **The Nuke.** The upgraded variant. Leaves craters. |
 | **Osmium** | Mid | Knockback Resistance | +Armor Toughness | **The Immovable.** Innate resistance pairs perfectly with the Mace's need to stay in melee range. |
 | **Star Silver** | Late | Aerial Slam (Fall Dmg Negation) | +Jump Height | **The Wind Mace.** Momentum-based. Enables high-altitude slams without taking fall damage. |
 | **Metallurgium** | Endgame | Highest Single-Hit Dmg | +Durability | **The Colossal.** The highest single-hit damage in the mod. Slow, devastating, and final. |
 
-### 2.2 The Spear Matrix (Locked)
-
+### 2.3 The Spear Matrix (Locked)
 *The Spear is a weapon of Control, Precision, and Reach (4.5 blocks). It dictates the terms of engagement.*
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
@@ -50,32 +53,70 @@
 | **Bronze** | Early | (None) | +Attack Speed | **The Grunt.** Light and easily forged. The ultimate early-game poke weapon. |
 | **Steel** | Mid | Shield-Disabling | +Durability | **The Phalanx.** Industrial and tough. Perfect for prolonged frontline warfare. |
 | **Light Steel** | Mid | Dash Synergy (E&W) | +Charge Damage | **The Lancer.** Built for momentum. Hits significantly harder on a Charge attack. |
-| **Osmium** | Mid | Knockback Resistance | +Armor Toughness | **The Anchor.** Heavy and dense. Increases armor toughness, reinforcing the immovable fantasy. |
-| **Banglum** | Mid | Sticky Bomb on Jab | +Explosion Knockback | **The Sticky Harpoon.** Explosive recoil pushes you back, helping maintain 4.5-block distance. |
-| **Mythril** | Late | High Enchantability | +Attack Speed | **The Enchanter.** Incredibly light and sharp. Procs enchantments (Fire Aspect/Lifesteal) frequently. |
-| **Adamantite** | Late | Armor Shred | +Armor Penetration | **The Shredder.** Brutal jabs partially ignore armor points, ensuring the shred always gets through. |
-| **Palladium** | Late | Heat / Combustion | +Reach (4.7 blocks) | **The Ignition Lance.** A longer, hotter lance to safely apply fire stacks from even further away. |
-| **Runite** | Late | Freezing on Hit | +Attack Speed | **The Frost Lance.** Crystalline and fast. Rapid jabs stack the freeze effect, locking them in place. |
-| **Star Silver** | Endgame | Aerial Dive-Bomb | +Charge Range | **The Wyvern's Sting.** Aerodynamic. Lunge much further than normal to dive from the sky. |
+| **Osmium** | Mid | Knockback Resistance | +Armor Toughness | **The Anchor.** Heavy and dense. Increases armor toughness. |
+| **Banglum** | Mid | Sticky Bomb on Jab | +Explosion Knockback | **The Sticky Harpoon.** Explosive recoil pushes you back, helping maintain distance. |
+| **Legendary Banglum** | Late | Enhanced Sticky Bomb | +Explosion Radius | **The Volatile Harpoon.** The upgraded explosive spear. |
+| **Mythril** | Late | High Enchantability | +Attack Speed | **The Enchanter.** Incredibly light and sharp. Procs enchantments frequently. |
+| **Adamantite** | Late | Armor Shred | +Armor Penetration | **The Shredder.** Brutal jabs partially ignore armor points. |
+| **Palladium** | Late | Heat / Combustion | +Reach (4.7 blocks) | **The Ignition Lance.** A longer, hotter lance to safely apply fire stacks. |
+| **Runite** | Late | Freezing on Hit | +Attack Speed | **The Frost Lance.** Crystalline and fast. Rapid jabs stack the freeze effect. |
+| **Star Silver** | Endgame | Aerial Dive-Bomb | +Charge Range | **The Wyvern's Sting.** Aerodynamic. Lunge further to dive from the sky. |
+| **Hallowed** | Endgame | +5 Max Hearts | +Durability | **The Aegis.** The ultimate defensive pike. Plant your feet and survive. |
 
-### 2.3 The Rapier Matrix (Locked)
-
+### 2.4 The Rapier Matrix (Locked)
 *The Rapier is a finesse weapon. It relies on extreme attack speed (2.2) and precision.*
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
 | :--- | :--- | :--- | :--- | :--- |
-| **Aquarium** | Early/Mid | Amphibious Assassin | +Attack Speed | **The Tide-Piercer.** Light and fast. A blur in the water and a menace on land. |
-| **Prometheum** | Mid | Venomous Thrust (Poison) | +Armor Penetration | **The Toxic Duelist.** Thorny thrusts slip through cracks, ensuring Poison procs on armored targets. |
+| **Aquarium** | Early/Mid | Amphibious Assassin | +Attack Speed | **The Tide-Piercer.** Light and fast. A blur in the water. |
+| **Tidesinger** | Late | Amphibious Assassin (Upgraded) | +Attack Reach (3.5 blocks) | **The Abyssal Tide-Piercer.** Legendary upgrade. Poke from outside the enemy's hitbox while swimming circles. |
+| **Gold** | Mid | High Enchantability | +Attack Speed | **The Enchanter's Duelist.** Gleaming gold, ultra-fast. Procs enchantments at an absurd rate. |
+| **Prometheum** | Mid | Venomous Thrust (Poison) | +Armor Penetration | **The Toxic Duelist.** Thorny thrusts slip through cracks. |
 | **Mythril** | Late | High Enchantability | +Durability | **The Enchanter's Needle.** Absurdly high durability pool. The ultimate "set and forget" weapon. |
-| **Runite** | Late | Cryogenic Stab (Freezing) | +Attack Reach (3.5 blocks) | **The Frost Needle.** Crystalline and sharp. Keep them frozen at the very edge of your hitbox. |
-| **Star Silver** | Endgame | Aerial Agility | +Movement Speed | **The Acrobat.** Grants a passive speed boost. Dart in, land rapid thrusts, and dash out. |
+| **Runite** | Late | Cryogenic Stab (Freezing) | +Attack Reach | **The Frost Needle.** Keep them frozen at the very edge of your hitbox. |
+| **Star Silver** | Endgame | Aerial Agility | +Movement Speed | **The Acrobat.** Dart in, land rapid thrusts, and dash out. |
 
-*(Note: Adamantite and Palladium are excluded from the Rapier Matrix as their quirks would break the DPS Cap at 2.2 attack speed).*
+### 2.5 The Katana Matrix (Locked)
+*The Katana is the weapon of the duelist. It relies on high attack speed and critical strikes.*
 
-### 2.4 Other Weapon Classes (To Be Decided)
+| Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
+| :--- | :--- | :--- | :--- | :--- |
+| **Carmot** | Mid | Lifesteal | +Attack Speed | **The Blood Samurai.** Self-sustaining blender. The fast hits and crits proc Lifesteal constantly. |
+| **Palladium** | Late | Heat / Combustion | +Armor Penetration | **The Firestorm Edge.** Applies Heat stacks instantly. Slices through armor with a superheated blade. |
+| **Mythril** | Late | High Enchantability | +Durability | **The Enchanter's Blade.** Elegant, sharp, and lasts forever. |
+| **Star Platinum** | Endgame | Stellar Swiftness | +Crit Chance | **The Stellar Swiftblade.** Attacks at the absolute maximum tick-rate of the server. |
+| **Star Silver** | Endgame | Aerial Agility | +Movement Speed | **The Aerial Reaper.** Dive from the sky and run circles around them. |
 
-*   **Battle Axe:** [TBD]
-*   **Scythe:** [TBD]
-*   **Katana:** [TBD]
+*(Note: The **Star Platinum Katana** combined with a **Durasteel Infusion** creates the "Apex Predator" meta: maximum attack speed, maximum sharpness, and a chance to completely ignore armor points).*
+
+### 2.6 The Battle Axe Matrix (Locked)
+*The Battle Axe is a heavy, sweeping weapon with a built-in dash-and-slice mechanic.*
+
+| Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
+| :--- | :--- | :--- | :--- | :--- |
+| **Steel** | Mid | Shield-Disabling Sweep | +Armor Penetration | **The Vanguard.** Industrial and heavy. The perfect frontline weapon. |
+| **Midas Gold** | Mid | Golden Touch (Drops Gold) | +Armor Penetration | **The Golden Cleave.** King Midas's greed. Dash in, cleave the crowd, and print money. |
+| **Durasteel** | Late | Dash Charge | +Knockback Resistance | **The Juggernaut.** Dash into the room, cleave the squad, and don't get pushed out. |
+| **Palladium** | Late | Heat / Combustion | +Attack Speed | **The Firestorm.** A wide sweeping dash that applies fire stacks to everyone hit. |
+| **Adamantite** | Late | Armor Shred | +Durability | **The Armor Shredder.** Shred the durability of everyone in a squad at once. |
+| **Banglum** | Late | Explosive Cleave | +Knockback | **The Shockwave.** Dash in and trigger a massive explosion on the cleave. |
+| **Legendary Banglum** | Endgame | Enhanced Explosive Cleave | +Explosion Yield | **The Cataclysm.** The upgraded explosive axe. |
+
+### 2.7 The Scythe Matrix (Locked)
+*The Scythe is the ultimate crowd-control weapon. It has a wide sweeping arc and an "Execute" implicit.*
+
+| Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
+| :--- | :--- | :--- | :--- | :--- |
+| **Metallurgium** | Endgame | Highest Single-Hit Dmg | +Armor Penetration | **The Warlord's Reaper.** Slow, devastating. Cleaves armor and executes. |
+| **Adamantite** | Late | Armor Shred | +Durability | **The Entropy Sweeper.** Spin once and bankrupt a faction's gear supply. |
+| **Palladium** | Late | Heat / Combustion | +Sweep Range | **The Firestorm.** Swing once, apply max Heat stacks to five players. |
+| **Carmot** | Mid | Lifesteal | +Attack Speed | **The Blood Harvest.** Hit 4 enemies with one sweep, proc Lifesteal 4 times. |
+| **Banglum** | Late | Explosive Impact | +Knockback | **The Shockwave.** Spin into a group and scatter their formation. |
+| **Legendary Banglum** | Endgame | Enhanced Explosive Impact | +Explosion Radius | **The Extinction Event.** The upgraded explosive scythe. |
+
+### 2.8 Other Weapon Classes (To Be Decided)
+
+*   **Great Hammer:** [TBD]
+*   **Gauntlets:** [TBD]
 *   **Cutlass:** [TBD]
 *   **Simply Swords (Others):** [TBD after Beta texture pass]

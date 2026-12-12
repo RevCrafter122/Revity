@@ -11,7 +11,7 @@ It uses a **Hybrid Progression**, modeled exactly after Mythic Metals:
 *   **Linear (The Ladder):** Higher-tier metals (Adamantite, Metallurgium, Celestium) have higher raw stat ceilings. A Tier 4 weapon will always have a higher potential damage output than a Tier 2 weapon.
 *   **Branched (The Web):** Metals within the *same tier* (e.g., Adamantite, Mythril, Orichalcum) are **lateral peers**. They share the same stat ceiling, but offer completely different quirks. The player chooses their path based on playstyle, not raw numbers.
 
-To assign a weapon type to a specific metal, it must pass through a **Four-Criterion Filter**. If a metal fails even one of these criteria, the combination is excluded, and the player must use the **Infuser Table** to apply that metal's quirk to a safer weapon base.
+To assign a weapon type to a specific metal, it must pass through a **Five-Criterion Filter**. If a metal fails even one of these criteria, the combination is excluded, and the player must use the **Infuser Table** to apply that metal's quirk to a safer weapon base.
 
 ---
 
@@ -51,6 +51,12 @@ This is the ultimate mathematical filter. A weapon is a delivery system for stat
 **Example (Pass - Toolkit Consistency):** The **Palladium Spear**. Its Primary Quirk is Heat/Combustion. Its Secondary Base Stat is +Reach (4.7 blocks). The increased reach justifies why a fire weapon is so deadly, without giving it zero cooldown (which would break the geometry).
 **Example (Fail - Stat Inflation):** A Tier 2 metal getting a high-speed weapon and having its base damage buffed to match a Tier 4 metal. 
 
+### 5. The Legendary Upgrade Rule (The Evolution)
+*If a base metal gets a weapon class, its legendary counterpart automatically inherits it.*
+
+*   **The Rule:** If a base metal (like Banglum or Aquarium) passes the filter and gets a weapon, its Legendary variant (Legendary Banglum or Tidesinger) automatically inherits that weapon class. 
+*   **The Balance:** The legendary version retains the Primary Quirk of the base metal, but its Secondary Base Stat is upgraded to reflect its higher-tier status. It must still respect the Tier Ceiling Rule.
+
 ---
 **Conclusion:** 
-If a metal and weapon combination fails the **Base Stats & Combat Geometry** test, the quirk must not be forced onto the weapon. The player must use the Infuser Table to put that metal's quirk onto a weapon with a safer geometry. *Everything has a place; not everything belongs to everything.*
+If a metal and weapon combination fails the **Base Stats & Combat Geometry** or **Legendary Upgrade** tests, the quirk must not be forced onto the weapon. The player must use the Infuser Table to put that metal's quirk onto a weapon with a safer geometry. *Everything has a place; not everything belongs to everything.*
