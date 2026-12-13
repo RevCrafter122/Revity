@@ -1,6 +1,6 @@
 # RevCraft: Ultimate – Metal & Weapon Matrix
 
-> **Document Status:** Active Draft (Alpha Phase)
+> **Document Status:** Active Draft (Beta Phase)
 > **Scope:** RevCraft: Ultimate (Vanilla+ Perfected Sandbox) ONLY. 
 > **The Legendary Upgrade Rule:** If a base metal gets a weapon class, its legendary counterpart inherits that weapon class, retaining the Primary Quirk but upgrading the Secondary Base Stat to reflect its higher tier status.
 
