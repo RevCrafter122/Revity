@@ -1,8 +1,12 @@
 # RevCraft: Ultimate – Metal & Weapon Matrix
 
 > **Document Status:** Active Draft (Beta Phase)
+> 
 > **Scope:** RevCraft: Ultimate (Vanilla+ Perfected Sandbox) ONLY. 
+> 
 > **The Legendary Upgrade Rule:** If a base metal gets a weapon class, its legendary counterpart inherits that weapon class, retaining the Primary Quirk but upgrading the Secondary Base Stat to reflect its higher tier status.
+> 
+> **The Vanilla Metal Rule:** Vanilla metals (Gold, Diamond, Netherite) are fully integrated into the matrices. Their placements have passed the Five-Criterion Filter and have been carefully balanced to act as reliable, familiar stepping stones that do not overshadow the specialized Mythic Metals.
 
 ---
 
@@ -27,8 +31,8 @@
 
 ## 2. Weapons
 
-> **Current Phase:** Alpha. Baseline weapons and confirmed matrices are active.
-> **Alpha Rule:** Every metal gets a **Vanilla Sword** as a baseline. Additional weapons are assigned per class using the Four-Criterion Filter.
+> **Current Phase:** Planned for Beta.
+> **Beta Rule:** Every metal gets a **Vanilla Sword** as a baseline. Additional weapons are assigned per class using the Five-Criterion Filter.
 
 ### 2.1 The Universal Baseline: Vanilla Swords
 Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla Sword**. This is the "glue" of the combat system. Players will constantly hot-swap between their Sword and their specialized weapon. Swords provide the reliable, sweeping-edge AoE damage that anchors a player's loadout.
@@ -81,13 +85,12 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
 | :--- | :--- | :--- | :--- | :--- |
+| **Gold** | Early/Mid | High Enchantability | +Attack Speed | **The Noble Edge.** A gleaming, fast blade. Relies on max-level enchants and double-damage crits to overwhelm early-game opponents. |
 | **Carmot** | Mid | Lifesteal | +Attack Speed | **The Blood Samurai.** Self-sustaining blender. The fast hits and crits proc Lifesteal constantly. |
 | **Palladium** | Late | Heat / Combustion | +Armor Penetration | **The Firestorm Edge.** Applies Heat stacks instantly. Slices through armor with a superheated blade. |
-| **Mythril** | Late | High Enchantability | +Durability | **The Enchanter's Blade.** Elegant, sharp, and lasts forever. |
+| **Mythril** | Late | High Enchantability | +Durability | **The Enchanter's Blade.** Elegant, sharp, and lasts forever. The premium upgrade to the Gold Katana. |
 | **Star Platinum** | Endgame | Stellar Swiftness | +Crit Chance | **The Stellar Swiftblade.** Attacks at the absolute maximum tick-rate of the server. |
 | **Star Silver** | Endgame | Aerial Agility | +Movement Speed | **The Aerial Reaper.** Dive from the sky and run circles around them. |
-
-*(Note: The **Star Platinum Katana** combined with a **Durasteel Infusion** creates the "Apex Predator" meta: maximum attack speed, maximum sharpness, and a chance to completely ignore armor points).*
 
 ### 2.6 The Battle Axe Matrix (Locked)
 *The Battle Axe is a heavy, sweeping weapon with a built-in dash-and-slice mechanic.*
@@ -96,36 +99,55 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 | :--- | :--- | :--- | :--- | :--- |
 | **Steel** | Mid | Shield-Disabling Sweep | +Armor Penetration | **The Vanguard.** Industrial and heavy. The perfect frontline weapon. |
 | **Midas Gold** | Mid | Golden Touch (Drops Gold) | +Armor Penetration | **The Golden Cleave.** King Midas's greed. Dash in, cleave the crowd, and print money. |
+| **Diamond** | Mid | Balanced Stats | +Durability | **The Soldier's Axe.** No flashy quirks, just reliable, heavy damage. |
 | **Durasteel** | Late | Dash Charge | +Knockback Resistance | **The Juggernaut.** Dash into the room, cleave the squad, and don't get pushed out. |
 | **Palladium** | Late | Heat / Combustion | +Attack Speed | **The Firestorm.** A wide sweeping dash that applies fire stacks to everyone hit. |
 | **Adamantite** | Late | Armor Shred | +Durability | **The Armor Shredder.** Shred the durability of everyone in a squad at once. |
 | **Banglum** | Late | Explosive Cleave | +Knockback | **The Shockwave.** Dash in and trigger a massive explosion on the cleave. |
 | **Legendary Banglum** | Endgame | Enhanced Explosive Cleave | +Explosion Yield | **The Cataclysm.** The upgraded explosive axe. |
+| **Netherite** | Late | Knockback Resistance | +Armor Toughness | **The Siegebreaker.** The dash-and-cleave combined with Netherite's immovability. |
 
 ### 2.7 The Scythe Matrix (Locked)
 *The Scythe is the ultimate crowd-control weapon. It has a wide sweeping arc and an "Execute" implicit.*
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
 | :--- | :--- | :--- | :--- | :--- |
-| **Metallurgium** | Endgame | Highest Single-Hit Dmg | +Armor Penetration | **The Warlord's Reaper.** Slow, devastating. Cleaves armor and executes. |
+| **Diamond** | Mid | Balanced Stats | +Durability | **The Reliable Reaper.** Solid damage to push enemies into the execute threshold. |
+| **Carmot** | Mid | Lifesteal | +Attack Speed | **The Blood Harvest.** Hit 4 enemies with one sweep, proc Lifesteal 4 times. |
 | **Adamantite** | Late | Armor Shred | +Durability | **The Entropy Sweeper.** Spin once and bankrupt a faction's gear supply. |
 | **Palladium** | Late | Heat / Combustion | +Sweep Range | **The Firestorm.** Swing once, apply max Heat stacks to five players. |
-| **Carmot** | Mid | Lifesteal | +Attack Speed | **The Blood Harvest.** Hit 4 enemies with one sweep, proc Lifesteal 4 times. |
 | **Banglum** | Late | Explosive Impact | +Knockback | **The Shockwave.** Spin into a group and scatter their formation. |
 | **Legendary Banglum** | Endgame | Enhanced Explosive Impact | +Explosion Radius | **The Extinction Event.** The upgraded explosive scythe. |
+| **Metallurgium** | Endgame | Highest Single-Hit Dmg | +Armor Penetration | **The Warlord's Reaper.** Slow, devastating. Cleaves armor and executes. |
+| **Netherite** | Late | Knockback Resistance | +Armor Toughness | **The Executioner.** Heavy, unstoppable sweeps that refuse to be interrupted. |
 
 ### 2.8 The Great Hammer Matrix (Locked)
 *The Great Hammer is a two-handed, methodical siege weapon. It has a 0.8 attack speed (the slowest in the game) and a 4.0 block reach. Its implicit quirk is **Armor Sunder** (reducing the enemy's armor points, not durability).*
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
 | :--- | :--- | :--- | :--- | :--- |
+| **Diamond** | Mid | Balanced Stats | +Durability | **The Reliable Crusher.** A dependable siege weapon that won't shatter mid-swing. |
 | **Orichalcum** | Late | Armor Sunder (2-10%) | +Armor Toughness | **The Breaker.** The ultimate Builder's siege weapon. A slow, methodical tool that strips away armor points while the user's hidden Toughness exploit keeps them standing. |
 | **Metallurgium** | Endgame | Highest Single-Hit Dmg | +Armor Penetration | **The Warlord's Maul.** The absolute pinnacle of raw crushing force. A single swing deletes armor points and breaks ribs. For the player who wants to end a fight in one hit. |
+| **Netherite** | Late | Knockback Resistance | +Armor Toughness | **The Immovable Siege.** You plant your feet, swing the hammer, and nothing can push you back. |
+
+### 2.9 The Cutlass Matrix (Locked)
+*The Cutlass is a fast, slashing weapon with a 1.6 attack speed. Its implicit quirk is **Plunder** (increased chance to drop extra loot). It is the weapon of pragmatic survivalists, pirates, and resource grinders.*
+
+| Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
+| :--- | :--- | :--- | :--- | :--- |
+| **Bronze** | Early | (None) | +Attack Speed | **The Swashbuckler.** The ultimate early-game farming weapon. Fast, cheap, and helps new players gather mob drops. |
+| **Silver** | Mid | (Anti-Undead/Lunar) | +Looting (Enchant Synergy) | **The Monster Hunter.** Silver is historically the bane of monsters. Combined with Plunder, this blade is specifically for farming rare drops from undead or night mobs. |
+| **Aquarium** | Mid | Amphibious Assassin | +Attack Speed | **The Sea Raider.** A fast, brutal blade for boarding actions. Perfect for clearing Drowned or raiding Ocean Monuments. |
+| **Steel** | Mid | Shield-Disabling | +Armor Penetration | **The Naval Boarder.** Industrial and disciplined. A fast blade that breaks enemy shields and slices through armor. |
+| **Gold** | Mid | High Enchantability | +Attack Speed | **The Wealthy Duelist.** Fast, gleaming, and procs Looting III in minutes. |
+| **Diamond** | Mid | Balanced Stats | +Durability | **The Pragmatic Grinder.** A reliable, long-lasting tool for farming resources. |
+| **Midas Gold** | Late | Golden Touch (Drops Gold) | +Luck | **The Pirate King.** The ultimate economic weapon. The Plunder implicit + Golden Touch means you are literally turning enemies into piles of gold and loot. |
+
 ### 2.x Other Weapon Classes (To Be Decided)
 
-*   **Great Hammer:** [TBD]
 *   **Gauntlets:** [TBD]
-*   **Cutlass:** [TBD]
+*   **Twinblade:** [TBD]
 *   **Simply Swords (Others):** [TBD after Beta texture pass]
 
 ## 3. The Infuser Table: Paths & Capacities
