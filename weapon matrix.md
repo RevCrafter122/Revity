@@ -128,27 +128,47 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 | :--- | :--- | :--- | :--- | :--- |
 | **Diamond** | Mid | Balanced Stats | +Durability | **The Reliable Crusher.** A dependable siege weapon that won't shatter mid-swing. |
 | **Orichalcum** | Late | Armor Sunder (2-10%) | +Armor Toughness | **The Breaker.** The ultimate Builder's siege weapon. A slow, methodical tool that strips away armor points while the user's hidden Toughness exploit keeps them standing. |
-| **Metallurgium** | Endgame | Highest Single-Hit Dmg | +Armor Penetration | **The Warlord's Maul.** The absolute pinnacle of raw crushing force. A single swing deletes armor points and breaks ribs. For the player who wants to end a fight in one hit. |
+| **Metallurgium** | Endgame | Highest Single-Hit Dmg | +Armor Penetration | **The Warlord's Maul.** The absolute pinnacle of raw crushing force. A single swing deletes armor points and breaks ribs. |
 | **Netherite** | Late | Knockback Resistance | +Armor Toughness | **The Immovable Siege.** You plant your feet, swing the hammer, and nothing can push you back. |
 
 ### 2.9 The Cutlass Matrix (Locked)
-*The Cutlass is a fast, slashing weapon with a 1.6 attack speed. Its implicit quirk is **Plunder** (increased chance to drop extra loot). It is the weapon of pragmatic survivalists, pirates, and resource grinders.*
+*The Cutlass is a fast, slashing weapon with a 1.6 attack speed. Its implicit quirk is **Plunder** (increased chance to drop extra loot).*
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
 | :--- | :--- | :--- | :--- | :--- |
-| **Bronze** | Early | (None) | +Attack Speed | **The Swashbuckler.** The ultimate early-game farming weapon. Fast, cheap, and helps new players gather mob drops. |
-| **Silver** | Mid | (Anti-Undead/Lunar) | +Looting (Enchant Synergy) | **The Monster Hunter.** Silver is historically the bane of monsters. Combined with Plunder, this blade is specifically for farming rare drops from undead or night mobs. |
-| **Aquarium** | Mid | Amphibious Assassin | +Attack Speed | **The Sea Raider.** A fast, brutal blade for boarding actions. Perfect for clearing Drowned or raiding Ocean Monuments. |
-| **Steel** | Mid | Shield-Disabling | +Armor Penetration | **The Naval Boarder.** Industrial and disciplined. A fast blade that breaks enemy shields and slices through armor. |
-| **Gold** | Mid | High Enchantability | +Attack Speed | **The Wealthy Duelist.** Fast, gleaming, and procs Looting III in minutes. |
-| **Diamond** | Mid | Balanced Stats | +Durability | **The Pragmatic Grinder.** A reliable, long-lasting tool for farming resources. |
-| **Midas Gold** | Late | Golden Touch (Drops Gold) | +Luck | **The Pirate King.** The ultimate economic weapon. The Plunder implicit + Golden Touch means you are literally turning enemies into piles of gold and loot. |
+| **Bronze** | Early | (None) | +Attack Speed | **The Swashbuckler.** The ultimate early-game farming weapon. |
+| **Silver** | Mid | (Anti-Undead/Lunar) | +Looting (Enchant Synergy) | **The Monster Hunter.** Bane of the undead, perfect for farming rare drops. |
+| **Aquarium** | Mid | Amphibious Assassin | +Attack Speed | **The Sea Raider.** A fast, brutal blade for clearing Drowned. |
+| **Steel** | Mid | Shield-Disabling | +Armor Penetration | **The Naval Boarder.** Fast blade that breaks shields and slices armor. |
+| **Gold** | Mid | High Enchantability | +Attack Speed | **The Wealthy Duelist.** Fast, gleaming, procs Looting III instantly. |
+| **Diamond** | Mid | Balanced Stats | +Durability | **The Pragmatic Grinder.** A reliable, long-lasting farming tool. |
+| **Midas Gold** | Late | Golden Touch (Drops Gold) | +Luck | **The Pirate King.** Plunder + Golden Touch = turning enemies into piles of gold. |
 
-### 2.x Other Weapon Classes (To Be Decided)
+### 2.10 The Gauntlets Matrix (Locked)
+*The Gauntlets are the ultimate close-quarters, dual-wieldable weapon. They have the shortest reach (2.0 blocks) and the lowest base damage per hit, but they attack incredibly fast and proc quirks constantly.*
 
-*   **Gauntlets:** [TBD]
-*   **Twinblade:** [TBD]
-*   **Simply Swords (Others):** [TBD after Beta texture pass]
+| Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
+| :--- | :--- | :--- | :--- | :--- |
+| **Bronze** | Early | (None) | +Attack Speed | **The Pugilist.** The accessible, fast-hitting entry point for brawlers. |
+| **Midas Gold** | Mid | Golden Touch (Drops Gold) | +Luck | **The Golden Puncher.** Beat mobs to death and watch gold ingots pop out like a piñata. |
+| **Carmot** | Mid | Lifesteal | +Attack Speed | **The Vampire Monk.** 4-5 hits per second means Lifesteal procs constantly. Practically unkillable in melee. |
+| **Star Platinum** | Endgame | Stellar Swiftness | +Crit Chance | **The Celestial Blur.** A literal blur of fists. Unmatched speed and crits. |
+| **Netherite** | Late | Knockback Resistance | +Durability | **The Slugger.** Ensures you don't get knocked away while throwing your combo. |
+
+### 2.11 The Twinblade Matrix (Locked)
+*The Twinblade is a fast, double-ended spinning weapon. It strikes rapidly and hits multiple enemies in a sweeping arc.*
+
+| Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
+| :--- | :--- | :--- | :--- | :--- |
+| **Steel** | Mid | Shield-Disabling Sweep | +Durability | **The Infantry Whirlwind.** Reliable mid-game crowd control in an AoE. |
+| **Carmot** | Mid | Lifesteal | +Attack Speed | **The Blood Dervish.** Spin into a group of 5 players and proc Lifesteal 5 times. Immortal in team fights. |
+| **Adamantite** | Late | Armor Shred | +Armor Penetration | **The Blender.** Spin once, apply Armor Shred to everyone around you. |
+| **Star Silver** | Endgame | Aerial Agility | +Movement Speed | **The Wind Dancer.** Dive into a crowd, spin to shred them, and bounce out. |
+| **Star Platinum** | Endgame | Stellar Swiftness | +Crit Chance | **The Stellar Vortex.** Max speed + AoE. A literal tornado on the battlefield. |
+
+### 2.12 Other Weapon Classes (To Be Decided)
+
+*   **Simply Swords (Remaining Classes):** [TBD after Beta texture pass]
 
 ## 3. The Infuser Table: Paths & Capacities
 
