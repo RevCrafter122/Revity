@@ -114,7 +114,14 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 | **Banglum** | Late | Explosive Impact | +Knockback | **The Shockwave.** Spin into a group and scatter their formation. |
 | **Legendary Banglum** | Endgame | Enhanced Explosive Impact | +Explosion Radius | **The Extinction Event.** The upgraded explosive scythe. |
 
-### 2.8 Other Weapon Classes (To Be Decided)
+### 2.8 The Great Hammer Matrix (Locked)
+*The Great Hammer is a two-handed, methodical siege weapon. It has a 0.8 attack speed (the slowest in the game) and a 4.0 block reach. Its implicit quirk is **Armor Sunder** (reducing the enemy's armor points, not durability).*
+
+| Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
+| :--- | :--- | :--- | :--- | :--- |
+| **Orichalcum** | Late | Armor Sunder (2-10%) | +Armor Toughness | **The Breaker.** The ultimate Builder's siege weapon. A slow, methodical tool that strips away armor points while the user's hidden Toughness exploit keeps them standing. |
+| **Metallurgium** | Endgame | Highest Single-Hit Dmg | +Armor Penetration | **The Warlord's Maul.** The absolute pinnacle of raw crushing force. A single swing deletes armor points and breaks ribs. For the player who wants to end a fight in one hit. |
+### 2.x Other Weapon Classes (To Be Decided)
 
 *   **Great Hammer:** [TBD]
 *   **Gauntlets:** [TBD]
