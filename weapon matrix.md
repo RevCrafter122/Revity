@@ -166,7 +166,21 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 | **Star Silver** | Endgame | Aerial Agility | +Movement Speed | **The Wind Dancer.** Dive into a crowd, spin to shred them, and bounce out. |
 | **Star Platinum** | Endgame | Stellar Swiftness | +Crit Chance | **The Stellar Vortex.** Max speed + AoE. A literal tornado on the battlefield. |
 
-### 2.12 Other Weapon Classes (To Be Decided)
+### 2.12 The Glaive Matrix (Locked)
+*The Glaive is a reach attrition weapon (roughly 3.5 blocks). Its implicit quirk is **Bleed** (10–60% chance on hit; stacks up to 10 times and deals damage every second). It is not a burst finisher — it is a weapon of patient pressure, sustained stacking, and holding a line.*
+
+| Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
+| :--- | :--- | :--- | :--- | :--- |
+| **Steel** | Mid | Shield-Sunder Bleed (Bleed ticks cannot be blocked; Bleed ticks also disable shields) | +Armor Penetration | **The Attrition Infantry.** Disciplined, anti-shield pressure. The Spear disables shields on a direct jab; the Glaive makes the Bleed itself unblockable. |
+| **Light Steel** | Mid | Lancer's Hemorrhage (after an Earth & Water dash, the next sweep applies double Bleed stacks and extends Bleed duration by 2s) | +Charge Damage | **The Lancer's Sweep.** Momentum-driven Bleed burst. The only Glaive that uses dash momentum to amplify Bleed. |
+| **Osmium** | Mid | Concussive Bleed (taking explosion damage or knockback triggers a shockwave that applies 2–4 Bleed stacks to enemies within 3 blocks; 8s cooldown) | +Knockback Resistance | **The Blast-Attrition Engine.** Turns Osmium's Blast Protection and Knockback Resistance into an offensive area-Bleed trigger. Blasty players can intentionally trigger explosions to spread Bleed. |
+| **Kyber** | Mid | Void-Touched Bleed (Bleed bypasses armor and cannot be removed by fire or water; +20% Bleed damage in the End or void dimensions) | +Armor Toughness | **The Void Survivor.** Anti-Bypass Absorption keeps the wielder alive; Bleed wears down armor-bypassing mobs in the End. The only dimension-scaled Glaive. |
+| **Adamantite** | Late | Shredding Bleed (each Bleed tick also deals 1 durability damage to each worn armor piece; Armor Shred procs on Bleed ticks) | +Armor Penetration | **The Entropy Sweeper.** Patient, inevitable destruction. The only Glaive that turns Bleed into armor destruction. A milk bucket is the counter; without it, a Diamond chestplate reaches half durability in roughly 13 seconds at max stacks. |
+| **Orichalcum** | Late | Toughness-Fueled Bleed (Bleed tick damage scales with the wielder's Armor Toughness, +1% per toughness point, capped at +25%; full Orichalcum armor grants +1 Bleed stack cap) | +Armor Toughness | **The Builder's Attrition.** The Builder's hidden Toughness exploit becomes an offensive stat. Defensive investment directly translates to Bleed potency. |
+| **Durasteel** | Late | Immovable Bleed (Bleed stacks cannot be cleansed by movement or knockback; while the wielder is standing still, Bleed ticks 25% faster) | +Armor Toughness | **The Juggernaut's Reach.** Turns "I refuse to move" into a Bleed amplifier. Stand planted, hold the chokepoint, and bleed enemies faster. |
+
+*(Note: **Netherite was rejected** for the Glaive. A fire-based Bleed quirk that bypasses Fire Resistance would duplicate **Palladium's Heat/Combustion** identity, failing Technical Resonance. Netherite's identity is defensive — Knockback Resistance, toughness, fire immunity — not an offensive fire DoT. Palladium, Prometheum, Carmot, Runite, Aquarium/Tidesinger, Silver, Midas Gold, Star Silver, Star Platinum, Celestium, Mythril, and Banglum/Legendary Banglum also failed one or more of the Five-Criterion Filter checks. Mythril remains a reserve pick for an "enchanter's bleed" if the matrix ever needs one.)*
+### 2.x Other Weapon Classes (To Be Decided)
 
 *   **Simply Swords (Remaining Classes):** [TBD after Beta texture pass]
 
