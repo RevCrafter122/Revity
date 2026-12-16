@@ -180,6 +180,36 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 | **Durasteel** | Late | Immovable Bleed (Bleed stacks cannot be cleansed by movement or knockback; while the wielder is standing still, Bleed ticks 25% faster) | +Armor Toughness | **The Juggernaut's Reach.** Turns "I refuse to move" into a Bleed amplifier. Stand planted, hold the chokepoint, and bleed enemies faster. |
 
 *(Note: **Netherite was rejected** for the Glaive. A fire-based Bleed quirk that bypasses Fire Resistance would duplicate **Palladium's Heat/Combustion** identity, failing Technical Resonance. Netherite's identity is defensive — Knockback Resistance, toughness, fire immunity — not an offensive fire DoT. Palladium, Prometheum, Carmot, Runite, Aquarium/Tidesinger, Silver, Midas Gold, Star Silver, Star Platinum, Celestium, Mythril, and Banglum/Legendary Banglum also failed one or more of the Five-Criterion Filter checks. Mythril remains a reserve pick for an "enchanter's bleed" if the matrix ever needs one.)*
+
+### 2.13 The Halberd Matrix (Locked)
+*The Halberd is the longest-reach Bleed weapon. It has a 4.5-block reach, a 1.2 attack speed, and is two-handed. Its implicit quirk is **Bleed** (10–60% chance on hit; stacks up to 10 times and ticks every second). It is a max-range attrition weapon: stand at the edge of the fight, stack Bleed, and let time do the work.*
+
+| Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
+| :--- | :--- | :--- | :--- | :--- |
+| **Silver** | Mid | Silvered Bleed (Bleed ticks deal +50% damage to undead and prevent undead regeneration) | +Armor Penetration | **The Hunter's Reach.** The only Halberd with an anti-undead Bleed fusion. Patient, long-range monster hunting. |
+| **Carmot** | Mid | Sanguine Bleed (Bleed ticks restore missing HP to the wielder, up to max health) | +Attack Speed | **The Vampire's Siphon.** Instead of lifesteal on direct hits, the enemy's blood loss heals you. Aggressive poke rhythm; recovers chip damage in prolonged fights. |
+| **Prometheum** | Mid/Late | Verdant Bleed (Bleed ticks also apply Poison for 2 seconds) | +Armor Toughness | **The Venomous Thicket.** The only Halberd with a double DoT. Fits the living, thorny jungle metal. |
+| **Runite** | Late | Frostbite Bleed (Bleed ticks apply Slowness for the Bleed duration) | +Attack Reach (4.7 blocks) | **The Frostbite Lash.** The only Halberd that combines Bleed with movement control. Attrition through immobility. |
+| **Netherite** | Late | Withering Bleed (Bleed ticks reduce the target's healing received by 50%, including natural regeneration) | +Knockback Resistance | **The Relentless Press.** The only Halberd with an anti-heal fusion. Suppresses the target's ability to recover while bleeding. |
+| **Midas Gold** | Late | Gilded Bleed (kills on a target marked by Bleed drop extra gold, scaled by Luck) | +Luck | **The Patient Greed.** Turns Golden Touch into a precondition: the target must be bleeding before they die for the jackpot. Wealth through suffering. |
+| **Banglum** | Late | Volatile Bleed (when Bleed reaches 10 stacks, the target detonates, dealing AoE damage to nearby enemies) | +Knockback | **The Delayed Detonation.** The only Halberd that turns attrition into an explosion. Requires patience to reach max stacks. |
+| **Legendary Banglum** | Endgame | Enhanced Volatile Bleed (larger detonation radius, higher detonation damage) | +Explosion Yield | **The Cascading Fuse.** Inherits the Volatile Bleed fusion via the Legendary Upgrade Rule and amplifies it. |
+| **Hallowed** | Endgame | Aegis Bleed (Bleed ticks grant the wielder Absorption hearts, capped at 4) | +Durability | **The Paladin's Ward.** The enemy's suffering does not heal you; it manifests as a protective shield. Patches Hallowed's weakness to sudden burst damage. |
+
+**⚠️ Implementation Footnote — HP Restoration vs. Absorption (Do Not Dilute):**
+- **Carmot Halberd** restores **missing HP**. It is sustain for a war of attrition. It does nothing at full health and cannot prevent a sudden burst. It is countered directly by **Netherite Halberd's Withering Bleed** (healing received reduced by 50%).
+- **Hallowed Halberd** generates **temporary Absorption hearts**. It does not restore lost HP. It is a shield built before the storm, capped at 4 hearts. It is countered by **burst damage** (Banglum detonations, Adamantite shred) that strips the yellow hearts before they can be replenished. It must NOT be suppressed by anti-heal effects, or it becomes redundant with Carmot.
+- **Rock-Paper-Scissors:** Carmot beats slow chip damage; Hallowed beats a single predictable burst; Netherite suppresses Carmot; Banglum/Adamantite break Hallowed.
+
+**🛑 Rejected (Dilution or Five-Criteria Failure):**
+- **Steel, Light Steel, Osmium, Kyber, Adamantite, Orichalcum, Durasteel** — their Bleed fusions are already defined on the **Glaive**. Duplicating them on the Halberd dilutes the original identity.
+- **Palladium** — Heat/Combustion at 4.5-block range is already expressed on the **Spear**. A Bleed-accelerated combustion Halberd would be a second "fire from range" fusion and dilute the Spear's unique role.
+- **Star Silver, Star Platinum, Celestium** — aerial mobility metals. A grounded, committed, two-handed attrition weapon contradicts their identity. Star Platinum also fails Base Stats (max-speed metal on a 1.2 attack speed class).
+- **Aquarium / Tidesinger** — aquatic metal with a land-based Bleed polearm is a thematic mismatch.
+- **Mythril** — durability/enchantability is its identity. A "durable Bleed" weapon has no unique Bleed resonance; it is a stat-stick without a distinct fusion.
+- **Gold, Diamond** — fast/balanced soldier metals with no unique Bleed resonance. A "reliable Bleed" or "enchantable Bleed" is not a fusion; it is a generic stat-stick.
+
+
 ### 2.x Other Weapon Classes (To Be Decided)
 
 *   **Simply Swords (Remaining Classes):** [TBD after Beta texture pass]
