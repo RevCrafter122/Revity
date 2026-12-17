@@ -162,17 +162,34 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 | **Netherite** | Late | Knockback Resistance | +Durability | **The Slugger.** Ensures you don't get knocked away while throwing your combo. |
 
 ### 2.11 The Twinblade Matrix (Locked)
-*The Twinblade is a fast, double-ended spinning weapon. It strikes rapidly and hits multiple enemies in a sweeping arc.*
+*The Twinblade is a fast, double-ended spinning weapon. It has a 2.0 attack speed and a 3.5-block reach. Its implicit quirk is **attack-speed-on-hit** (5–25% chance per hit to gain attack speed), and its spin attack targets entities from all angles. It is the **momentum blender** of the weapon classes — every entry below fuses the metal's identity with the spin and the tempo-stacking loop.*
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
 | :--- | :--- | :--- | :--- | :--- |
-| **Silver Steel** | Early | Cleansing Whirl (spin hits on undead have 15% chance to cleanse one debuff; if a single spin hits 3+ undead, cleanse all undead-applied debuffs, 10s cooldown) | +Attack Speed | **The Cleansing Storm.** AoE undead blender; mass-cleanse on 3+ hits. |
-| **Steel** | Mid | Shield-Disabling Sweep | +Durability | **The Infantry Whirlwind.** Reliable mid-game crowd control in an AoE. |
-| **Carmot** | Mid | Lifesteal | +Attack Speed | **The Blood Dervish.** Spin into a group of 5 players and proc Lifesteal 5 times. Immortal in team fights. |
-| **Adamantite** | Late | Armor Shred | +Armor Penetration | **The Blender.** Spin once, apply Armor Shred to everyone around you. |
-| **Star Silver** | Endgame | Aerial Agility | +Movement Speed | **The Wind Dancer.** Dive into a crowd, spin to shred them, and bounce out. |
-| **Star Platinum** | Endgame | Stellar Swiftness | +Crit Chance | **The Stellar Vortex.** Max speed + AoE. A literal tornado on the battlefield. |
+| **Silver Steel** | Early | **Cleansing Whirl** — spin hits on undead have a 15% chance to cleanse one undead-applied debuff from the wielder; if a single spin hits 3+ undead, cleanse all undead-applied debuffs (10s cooldown). Illegal enchants (Sharpness V + Smite V) legal. | +Attack Speed | **The Cleansing Storm.** AoE undead blender; mass-cleanse on 3+ hits. Early-game PvE harvester. |
+| **Steel** | Mid | **Shield-Sunder Vortex** — every spin disables shields within the spin radius and extends shield cooldown recovery by 50% for 4s. Each enemy hit by the spin grants **+1 Tempo stack** (attack speed) for 3s, up to 5 stacks. | +Armor Penetration | **The Shieldbreaker.** An area shield-disabler that accelerates as it spins. Steel's shield-disabling identity, expressed as tempo rather than a single jab. |
+| **Carmot** | Mid | **Blood Debt** — direct hits build **Blood Debt** (stored healing). Spin attacks cash out all Blood Debt as instant healing per enemy hit. Spin hits do not heal on their own; direct hits mark targets for +25% Debt gain. | +Attack Speed | **The Blood Ledger.** A build-and-cash-out sustain loop. Prime Debt with direct hits, cash it out with a spin through a crowd. |
+| **Adamantite** | Late | **Shredding Momentum** — each spin hit deals 1 durability damage to each worn armor piece and grants **+1 Shred Tempo** (attack speed) for 3s, up to 5 stacks. At 5 stacks, spin hits deal 2 durability damage and extend stack duration by 1s. | +Armor Penetration | **The Accelerating Grinder.** Entropy that snowballs. The longer you spin, the faster and harder the shred. |
+| **Star Silver** | Endgame | **Aerial Vortex** — spin attacks while airborne deal +25% damage, apply Slowness I for 2s, and refresh fall-damage negation for 3s. Landing from an airborne spin creates a small shockwave that knocks enemies back 1–2 blocks. | +Movement Speed | **The Storm Dancer.** The only Star Silver weapon that stays airborne while spinning. Sustained aerial crowd control. |
+| **Star Platinum** | Endgame | **Stellar Overdrive** — attack-speed-on-hit stacks up to 10 instead of the standard cap. Each spin hit grants +1 Overdrive stack and +1% crit chance. At 10 stacks, spin attacks hit twice (second spin at half damage). | +Crit Chance | **The Overdrive Engine.** A runaway speed-stacking loop. The longer you spin, the faster, the more critical, until you double-spin. |
 
+**⚠️ Implementation Footnotes (Do Not Dilute):**
+- **Steel** — The Spear disables shields on a direct jab; the Glaive makes Bleed unblockable; the Battle Axe disables on a dash-cleave. The Twinblade's fusion is **area shield-sunder + tempo stacking** — a distinct delivery.
+- **Carmot** — The Scythe heals instantly on a wide sweep; the Katana heals on fast direct hits; the Gauntlets heal on rapid direct hits. The Twinblade is the **only Carmot weapon that stores healing and converts it on a spin**.
+- **Adamantite** — The Spear shreds on jabs; the Scythe shreds instantly on a wide sweep; the Battle Axe shreds on a dash-cleave; the Glaive shreds on Bleed ticks. The Twinblade is the **only Adamantite weapon that accelerates the shred through its own attack speed**.
+- **Star Silver** — The Spear is a dive-bomb; the Mace is a high-altitude slam; the Rapier/Katana are dash-in/dash-out. The Twinblade is the **only Star Silver weapon that stays airborne while spinning**.
+- **Star Platinum** — The Katana is single-target speed crits; the Gauntlets are dual-wield speed. The Twinblade is **speed-stacking on a spin** — a distinct snowball identity.
+- **Silver Steel** — The Scythe is an execute horde-clearer; the Spear is a cleansing poke; the Gauntlets are a single-target Smite flurry; the Halberd is anti-undead Bleed. The Twinblade is **AoE cleanse on 3+ hits** — a distinct mass-purge identity.
+
+**🛑 Rejected (Dilution or Six-Criteria Failure):**
+- **Orichalcum** — the Toughness-Fueled Bleed fusion is already on the **Glaive**. A Twinblade version would duplicate or dilute that fusion.
+- **Kyber** — Void-Touched Bleed is already on the **Glaive**. A Twinblade version would duplicate the dimension-scaled Bleed identity.
+- **Osmium, Light Steel, Durasteel** — their Bleed fusions are on the **Glaive**. Repeating them on the Twinblade dilutes the original identities.
+- **Palladium, Prometheum, Runite, Netherite, Midas Gold, Banglum / Legendary Banglum, Hallowed** — their fusions are on the **Halberd** (Verdant Bleed, Frostbite Bleed, Withering Bleed, Gilded Bleed, Volatile Bleed, Aegis Bleed) or the **Spear/Battle Axe/Scythe** (Heat/Combustion). A Twinblade version would duplicate or dilute those identities.
+- **Mythril, Gold, Diamond** — no unique spin-specific fusion; a "durable/enchantable/reliable Twinblade" is a generic stat-stick, not a fusion.
+- **Aquarium / Tidesinger** — aquatic metals; the Twinblade is a grounded spin blender. Thematic mismatch.
+- **Celestium** — Tier 4 spatial mobility; its identity is precision dueling (Rapier) and Elytra synergy, not a grounded spinning blender. It would also risk the Reach/Speed geometry.
+- **Bosnian/other metals** — no distinct fusion proposed; excluded to keep the matrix identity-clean.
 ### 2.12 The Glaive Matrix (Locked)
 *The Glaive is a reach attrition weapon (roughly 3.5 blocks). Its implicit quirk is **Bleed** (10–60% chance on hit; stacks up to 10 times and deals damage every second). It is not a burst finisher — it is a weapon of patient pressure, sustained stacking, and holding a line.*
 
