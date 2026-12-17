@@ -6,7 +6,7 @@
 > 
 > **The Legendary Upgrade Rule:** If a base metal gets a weapon class, its legendary counterpart inherits that weapon class, retaining the Primary Quirk but upgrading the Secondary Base Stat to reflect its higher tier status.
 > 
-> **The Vanilla Metal Rule:** Vanilla metals (Gold, Diamond, Netherite) are fully integrated into the matrices. Their placements have passed the Five-Criterion Filter and have been carefully balanced to act as reliable, familiar stepping stones that do not overshadow the specialized Mythic Metals.
+> **The Vanilla Metal Rule:** Vanilla metals (Gold, Diamond, Netherite) are fully integrated into the matrices. Their placements have passed the Six-Criterion Filter and have been carefully balanced to act as reliable, familiar stepping stones that do not overshadow the specialized Mythic Metals.
 
 ---
 
@@ -23,16 +23,18 @@
 | **Legendary Banglum** (alloy) | **Light Steel** (alloy) | **Manganese** (ore) | **Metallurgium** (alloy) |
 | **Midas Gold** (ore) | **Mythril** (ore) | **Netherite** (vanilla) | **Orichalcum** (ore) |
 | **Osmium** (ore) | **Palladium** (ore) | **Platinum** (ore) | **Prometheum** (ore) |
-| **Quadrillium** (ore) | **Runite** (ore) | **Silver** (ore) | **Star Platinum** (alloy) |
-| **Star Silver** (alloy) | **Starrite** (ore) | **Steel** (alloy) | **Tidesinger** (alloy) |
-| **Tin** (ore) | **Unobtainium** (ore) | **Zinc** (ore) | |
+| **Quadrillium** (ore) | **Runite** (ore) | **Silver** (ore) | **Silver Steel** (alloy) |
+| **Star Platinum** (alloy) | **Star Silver** (alloy) | **Starrite** (ore) | **Steel** (alloy) |
+| **Tidesinger** (alloy) | **Tin** (ore) | **Unobtainium** (ore) | **Zinc** (ore) |
+
+*Silver is the raw ore; **Silver Steel** is the alloy forged from Iron + Silver, and is the metal used for gear. Silver Steel has the same base stats as Bronze and Gold, but deals -20% damage to players and 3x damage to undead mobs, can legally hold mutually-exclusive enchantments (e.g. Sharpness V + Smite V), and reduces undead-applied effects.*
 
 ---
 
 ## 2. Weapons
 
 > **Current Phase:** Planned for Beta.
-> **Beta Rule:** Every metal gets a **Vanilla Sword** as a baseline. Additional weapons are assigned per class using the Five-Criterion Filter.
+> **Beta Rule:** Every metal gets a **Vanilla Sword** as a baseline. Additional weapons are assigned per class using the Six-Criterion Filter.
 
 ### 2.1 The Universal Baseline: Vanilla Swords
 Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla Sword**. This is the "glue" of the combat system. Players will constantly hot-swap between their Sword and their specialized weapon. Swords provide the reliable, sweeping-edge AoE damage that anchors a player's loadout.
@@ -55,6 +57,7 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
 | :--- | :--- | :--- | :--- | :--- |
 | **Bronze** | Early | (None) | +Attack Speed | **The Grunt.** Light and easily forged. The ultimate early-game poke weapon. |
+| **Silver Steel** | Early | Cleansing Thrust (direct hits on undead cleanse one undead-applied debuff from the wielder; 2s cooldown) | +Attack Speed | **The Purifying Pike.** Reach + illegal enchants make safe undead poking; cleanse keeps corruption at bay. |
 | **Steel** | Mid | Shield-Disabling | +Durability | **The Phalanx.** Industrial and tough. Perfect for prolonged frontline warfare. |
 | **Light Steel** | Mid | Dash Synergy (E&W) | +Charge Damage | **The Lancer.** Built for momentum. Hits significantly harder on a Charge attack. |
 | **Osmium** | Mid | Knockback Resistance | +Armor Toughness | **The Anchor.** Heavy and dense. Increases armor toughness. |
@@ -79,6 +82,7 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 | **Mythril** | Late | High Enchantability | +Durability | **The Enchanter's Needle.** Absurdly high durability pool. The ultimate "set and forget" weapon. |
 | **Runite** | Late | Cryogenic Stab (Freezing) | +Attack Reach | **The Frost Needle.** Keep them frozen at the very edge of your hitbox. |
 | **Star Silver** | Endgame | Aerial Agility | +Movement Speed | **The Acrobat.** Dart in, land rapid thrusts, and dash out. |
+| **Celestium** | Endgame | Spatial Agility (Elytra/Firework Synergy) | +Movement Speed | **The Voidpiercer.** A Tier 4 spatial duelist blade. Out-positions everyone without violating the Reach Penalty. |
 
 ### 2.5 The Katana Matrix (Locked)
 *The Katana is the weapon of the duelist. It relies on high attack speed and critical strikes.*
@@ -112,6 +116,7 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
 | :--- | :--- | :--- | :--- | :--- |
+| **Silver Steel** | Early | Grave Reaper (against undead, execute threshold raised from 10% to 15–20%; Smite V + Sharpness V legal) | +Durability | **The Undead Reaper.** Horde-clearer; purifies the dead with execute and illegal enchants. |
 | **Diamond** | Mid | Balanced Stats | +Durability | **The Reliable Reaper.** Solid damage to push enemies into the execute threshold. |
 | **Carmot** | Mid | Lifesteal | +Attack Speed | **The Blood Harvest.** Hit 4 enemies with one sweep, proc Lifesteal 4 times. |
 | **Adamantite** | Late | Armor Shred | +Durability | **The Entropy Sweeper.** Spin once and bankrupt a faction's gear supply. |
@@ -137,7 +142,7 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
 | :--- | :--- | :--- | :--- | :--- |
 | **Bronze** | Early | (None) | +Attack Speed | **The Swashbuckler.** The ultimate early-game farming weapon. |
-| **Silver** | Mid | (Anti-Undead/Lunar) | +Looting (Enchant Synergy) | **The Monster Hunter.** Bane of the undead, perfect for farming rare drops. |
+| **Silver Steel** | Early | Undead Bane (3x undead, -20% players) + Illegal Enchants | +Looting (Enchant Synergy) | **The Monster Hunter.** Bane of the undead, perfect for farming rare drops. |
 | **Aquarium** | Mid | Amphibious Assassin | +Attack Speed | **The Sea Raider.** A fast, brutal blade for clearing Drowned. |
 | **Steel** | Mid | Shield-Disabling | +Armor Penetration | **The Naval Boarder.** Fast blade that breaks shields and slices armor. |
 | **Gold** | Mid | High Enchantability | +Attack Speed | **The Wealthy Duelist.** Fast, gleaming, procs Looting III instantly. |
@@ -150,6 +155,7 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
 | :--- | :--- | :--- | :--- | :--- |
 | **Bronze** | Early | (None) | +Attack Speed | **The Pugilist.** The accessible, fast-hitting entry point for brawlers. |
+| **Silver Steel** | Early | Consecrated Knuckles (10% chance per hit on undead to cleanse one debuff; every 4th consecutive hit on same undead triggers Smite burst, 2s cooldown) | +Attack Speed | **The Purifying Fists.** Fastest single-target undead DPS; illegal enchants reward frequency. |
 | **Midas Gold** | Mid | Golden Touch (Drops Gold) | +Luck | **The Golden Puncher.** Beat mobs to death and watch gold ingots pop out like a piñata. |
 | **Carmot** | Mid | Lifesteal | +Attack Speed | **The Vampire Monk.** 4-5 hits per second means Lifesteal procs constantly. Practically unkillable in melee. |
 | **Star Platinum** | Endgame | Stellar Swiftness | +Crit Chance | **The Celestial Blur.** A literal blur of fists. Unmatched speed and crits. |
@@ -160,6 +166,7 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
 | :--- | :--- | :--- | :--- | :--- |
+| **Silver Steel** | Early | Cleansing Whirl (spin hits on undead have 15% chance to cleanse one debuff; if a single spin hits 3+ undead, cleanse all undead-applied debuffs, 10s cooldown) | +Attack Speed | **The Cleansing Storm.** AoE undead blender; mass-cleanse on 3+ hits. |
 | **Steel** | Mid | Shield-Disabling Sweep | +Durability | **The Infantry Whirlwind.** Reliable mid-game crowd control in an AoE. |
 | **Carmot** | Mid | Lifesteal | +Attack Speed | **The Blood Dervish.** Spin into a group of 5 players and proc Lifesteal 5 times. Immortal in team fights. |
 | **Adamantite** | Late | Armor Shred | +Armor Penetration | **The Blender.** Spin once, apply Armor Shred to everyone around you. |
@@ -173,35 +180,35 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 | :--- | :--- | :--- | :--- | :--- |
 | **Steel** | Mid | Shield-Sunder Bleed (Bleed ticks cannot be blocked; Bleed ticks also disable shields) | +Armor Penetration | **The Attrition Infantry.** Disciplined, anti-shield pressure. The Spear disables shields on a direct jab; the Glaive makes the Bleed itself unblockable. |
 | **Light Steel** | Mid | Lancer's Hemorrhage (after an Earth & Water dash, the next sweep applies double Bleed stacks and extends Bleed duration by 2s) | +Charge Damage | **The Lancer's Sweep.** Momentum-driven Bleed burst. The only Glaive that uses dash momentum to amplify Bleed. |
-| **Osmium** | Mid | Concussive Bleed (taking explosion damage or knockback triggers a shockwave that applies 2–4 Bleed stacks to enemies within 3 blocks; 8s cooldown) | +Knockback Resistance | **The Blast-Attrition Engine.** Turns Osmium's Blast Protection and Knockback Resistance into an offensive area-Bleed trigger. Blasty players can intentionally trigger explosions to spread Bleed. |
+| **Osmium** | Mid | Concussive Bleed (taking explosion damage or knockback triggers a shockwave that applies 2–4 Bleed stacks to enemies within 3 blocks; 8s cooldown) | +Knockback Resistance | **The Blast-Attrition Engine.** Turns Osmium's Blast Protection and Knockback Resistance into an offensive area-Bleed trigger. |
 | **Kyber** | Mid | Void-Touched Bleed (Bleed bypasses armor and cannot be removed by fire or water; +20% Bleed damage in the End or void dimensions) | +Armor Toughness | **The Void Survivor.** Anti-Bypass Absorption keeps the wielder alive; Bleed wears down armor-bypassing mobs in the End. The only dimension-scaled Glaive. |
-| **Adamantite** | Late | Shredding Bleed (each Bleed tick also deals 1 durability damage to each worn armor piece; Armor Shred procs on Bleed ticks) | +Armor Penetration | **The Entropy Sweeper.** Patient, inevitable destruction. The only Glaive that turns Bleed into armor destruction. A milk bucket is the counter; without it, a Diamond chestplate reaches half durability in roughly 13 seconds at max stacks. |
-| **Orichalcum** | Late | Toughness-Fueled Bleed (Bleed tick damage scales with the wielder's Armor Toughness, +1% per toughness point, capped at +25%; full Orichalcum armor grants +1 Bleed stack cap) | +Armor Toughness | **The Builder's Attrition.** The Builder's hidden Toughness exploit becomes an offensive stat. Defensive investment directly translates to Bleed potency. |
-| **Durasteel** | Late | Immovable Bleed (Bleed stacks cannot be cleansed by movement or knockback; while the wielder is standing still, Bleed ticks 25% faster) | +Armor Toughness | **The Juggernaut's Reach.** Turns "I refuse to move" into a Bleed amplifier. Stand planted, hold the chokepoint, and bleed enemies faster. |
+| **Adamantite** | Late | Shredding Bleed (each Bleed tick also deals 1 durability damage to each worn armor piece; Armor Shred procs on Bleed ticks) | +Armor Penetration | **The Entropy Sweeper.** Patient, inevitable destruction. The only Glaive that turns Bleed into armor destruction. |
+| **Orichalcum** | Late | Toughness-Fueled Bleed (Bleed tick damage scales with the wielder's Armor Toughness, +1% per toughness point, capped at +25%; full Orichalcum armor grants +1 Bleed stack cap) | +Armor Toughness | **The Builder's Attrition.** The Builder's hidden Toughness exploit becomes an offensive stat. |
+| **Durasteel** | Late | Immovable Bleed (Bleed stacks cannot be cleansed by movement or knockback; while the wielder is standing still, Bleed ticks 25% faster) | +Armor Toughness | **The Juggernaut's Reach.** Turns "I refuse to move" into a Bleed amplifier. |
 
-*(Note: **Netherite was rejected** for the Glaive. A fire-based Bleed quirk that bypasses Fire Resistance would duplicate **Palladium's Heat/Combustion** identity, failing Technical Resonance. Netherite's identity is defensive — Knockback Resistance, toughness, fire immunity — not an offensive fire DoT. Palladium, Prometheum, Carmot, Runite, Aquarium/Tidesinger, Silver, Midas Gold, Star Silver, Star Platinum, Celestium, Mythril, and Banglum/Legendary Banglum also failed one or more of the Five-Criterion Filter checks. Mythril remains a reserve pick for an "enchanter's bleed" if the matrix ever needs one.)*
+*(Note: **Netherite was rejected** for the Glaive. A fire-based Bleed quirk that bypasses Fire Resistance would duplicate **Palladium's Heat/Combustion** identity, failing Technical Resonance. Palladium, Prometheum, Carmot, Runite, Aquarium/Tidesinger, Silver Steel, Midas Gold, Star Silver, Star Platinum, Celestium, Mythril, and Banglum/Legendary Banglum also failed one or more of the Six-Criterion Filter checks. Mythril remains a reserve pick for an "enchanter's bleed" if the matrix ever needs one.)*
 
 ### 2.13 The Halberd Matrix (Locked)
 *The Halberd is the longest-reach Bleed weapon. It has a 4.5-block reach, a 1.2 attack speed, and is two-handed. Its implicit quirk is **Bleed** (10–60% chance on hit; stacks up to 10 times and ticks every second). It is a max-range attrition weapon: stand at the edge of the fight, stack Bleed, and let time do the work.*
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
 | :--- | :--- | :--- | :--- | :--- |
-| **Silver** | Mid | Silvered Bleed (Bleed ticks deal +50% damage to undead and prevent undead regeneration) | +Armor Penetration | **The Hunter's Reach.** The only Halberd with an anti-undead Bleed fusion. Patient, long-range monster hunting. |
-| **Carmot** | Mid | Sanguine Bleed (Bleed ticks restore missing HP to the wielder, up to max health) | +Attack Speed | **The Vampire's Siphon.** Instead of lifesteal on direct hits, the enemy's blood loss heals you. Aggressive poke rhythm; recovers chip damage in prolonged fights. |
-| **Prometheum** | Mid/Late | Verdant Bleed (Bleed ticks also apply Poison for 2 seconds) | +Armor Toughness | **The Venomous Thicket.** The only Halberd with a double DoT. Fits the living, thorny jungle metal. |
-| **Runite** | Late | Frostbite Bleed (Bleed ticks apply Slowness for the Bleed duration) | +Attack Reach (4.7 blocks) | **The Frostbite Lash.** The only Halberd that combines Bleed with movement control. Attrition through immobility. |
-| **Netherite** | Late | Withering Bleed (Bleed ticks reduce the target's healing received by 50%, including natural regeneration) | +Knockback Resistance | **The Relentless Press.** The only Halberd with an anti-heal fusion. Suppresses the target's ability to recover while bleeding. |
-| **Midas Gold** | Late | Gilded Bleed (kills on a target marked by Bleed drop extra gold, scaled by Luck) | +Luck | **The Patient Greed.** Turns Golden Touch into a precondition: the target must be bleeding before they die for the jackpot. Wealth through suffering. |
-| **Banglum** | Late | Volatile Bleed (when Bleed reaches 10 stacks, the target detonates, dealing AoE damage to nearby enemies) | +Knockback | **The Delayed Detonation.** The only Halberd that turns attrition into an explosion. Requires patience to reach max stacks. |
+| **Silver Steel** | Early | Silvered Bleed + Undead Bane (Bleed ticks deal +50% damage to undead and prevent undead regeneration; 3x undead damage, -20% player damage, illegal enchants) | +Armor Penetration | **The Hunter's Reach.** The only Halberd with an anti-undead Bleed fusion. |
+| **Carmot** | Mid | Sanguine Bleed (Bleed ticks restore missing HP to the wielder, up to max health) | +Attack Speed | **The Vampire's Siphon.** Instead of lifesteal on direct hits, the enemy's blood loss heals you. |
+| **Prometheum** | Mid/Late | Verdant Bleed (Bleed ticks also apply Poison for 2 seconds) | +Armor Toughness | **The Venomous Thicket.** The only Halberd with a double DoT. |
+| **Runite** | Late | Frostbite Bleed (Bleed ticks apply Slowness for the Bleed duration) | +Attack Reach (4.7 blocks) | **The Frostbite Lash.** The only Halberd that combines Bleed with movement control. |
+| **Netherite** | Late | Withering Bleed (Bleed ticks reduce the target's healing received by 50%, including natural regeneration) | +Knockback Resistance | **The Relentless Press.** The only Halberd with an anti-heal fusion. |
+| **Midas Gold** | Late | Gilded Bleed (kills on a target marked by Bleed drop extra gold, scaled by Luck) | +Luck | **The Patient Greed.** Turns Golden Touch into a precondition: the target must be bleeding before they die for the jackpot. |
+| **Banglum** | Late | Volatile Bleed (when Bleed reaches 10 stacks, the target detonates, dealing AoE damage to nearby enemies) | +Knockback | **The Delayed Detonation.** The only Halberd that turns attrition into an explosion. |
 | **Legendary Banglum** | Endgame | Enhanced Volatile Bleed (larger detonation radius, higher detonation damage) | +Explosion Yield | **The Cascading Fuse.** Inherits the Volatile Bleed fusion via the Legendary Upgrade Rule and amplifies it. |
-| **Hallowed** | Endgame | Aegis Bleed (Bleed ticks grant the wielder Absorption hearts, capped at 4) | +Durability | **The Paladin's Ward.** The enemy's suffering does not heal you; it manifests as a protective shield. Patches Hallowed's weakness to sudden burst damage. |
+| **Hallowed** | Endgame | Aegis Bleed (Bleed ticks grant the wielder Absorption hearts, capped at 4) | +Durability | **The Paladin's Ward.** The enemy's suffering does not heal you; it manifests as a protective shield. |
 
 **⚠️ Implementation Footnote — HP Restoration vs. Absorption (Do Not Dilute):**
 - **Carmot Halberd** restores **missing HP**. It is sustain for a war of attrition. It does nothing at full health and cannot prevent a sudden burst. It is countered directly by **Netherite Halberd's Withering Bleed** (healing received reduced by 50%).
 - **Hallowed Halberd** generates **temporary Absorption hearts**. It does not restore lost HP. It is a shield built before the storm, capped at 4 hearts. It is countered by **burst damage** (Banglum detonations, Adamantite shred) that strips the yellow hearts before they can be replenished. It must NOT be suppressed by anti-heal effects, or it becomes redundant with Carmot.
 - **Rock-Paper-Scissors:** Carmot beats slow chip damage; Hallowed beats a single predictable burst; Netherite suppresses Carmot; Banglum/Adamantite break Hallowed.
 
-**🛑 Rejected (Dilution or Five-Criteria Failure):**
+**🛑 Rejected (Dilution or Six-Criteria Failure):**
 - **Steel, Light Steel, Osmium, Kyber, Adamantite, Orichalcum, Durasteel** — their Bleed fusions are already defined on the **Glaive**. Duplicating them on the Halberd dilutes the original identity.
 - **Palladium** — Heat/Combustion at 4.5-block range is already expressed on the **Spear**. A Bleed-accelerated combustion Halberd would be a second "fire from range" fusion and dilute the Spear's unique role.
 - **Star Silver, Star Platinum, Celestium** — aerial mobility metals. A grounded, committed, two-handed attrition weapon contradicts their identity. Star Platinum also fails Base Stats (max-speed metal on a 1.2 attack speed class).
@@ -209,8 +216,28 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 - **Mythril** — durability/enchantability is its identity. A "durable Bleed" weapon has no unique Bleed resonance; it is a stat-stick without a distinct fusion.
 - **Gold, Diamond** — fast/balanced soldier metals with no unique Bleed resonance. A "reliable Bleed" or "enchantable Bleed" is not a fusion; it is a generic stat-stick.
 
+### 2.13b Silver Steel Weapon Roster (Locked Summary)
+Silver Steel is the **PvE specialist** metal of RevCraft: Ultimate.
 
-### 2.x Other Weapon Classes (To Be Decided)
+**Locked Weapons:**
+- **Cutlass** — Undead Bane + Illegal Enchants + Plunder
+- **Halberd** — Silvered Bleed + Undead Bane
+- **Scythe** — Grave Reaper (raised execute threshold vs. undead)
+- **Spear** — Cleansing Thrust (undead debuff cleanse)
+- **Gauntlets** — Consecrated Knuckles (Smite burst + cleanse)
+- **Twinblade** — Cleansing Whirl (AoE undead blender + mass-cleanse)
+
+**Reserve:**
+- **Battle Axe** — PvP-heavy class; Silver Steel’s −20% player damage makes it a poor fit.
+- **Great Hammer** — slow siege class; undead niche is already covered by Scythe/Gauntlets.
+- **Mace** — saturated class; undead damage does not add a distinct mechanical identity.
+
+**Rejected:**
+- **Katana** — duelist class; −20% player damage makes it PvP-poor.
+- **Rapier** — duelist class; same issue.
+- **Glaive** — Silver Steel already has the **Halberd** with Silvered Bleed; a Glaive would duplicate or dilute that anti-undead Bleed identity.
+
+### 2.14 Other Weapon Classes (To Be Decided)
 
 *   **Simply Swords (Remaining Classes):** [TBD after Beta texture pass]
 
