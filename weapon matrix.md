@@ -127,41 +127,72 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 | **Netherite** | Late | Knockback Resistance | +Armor Toughness | **The Executioner.** Heavy, unstoppable sweeps that refuse to be interrupted. |
 
 ### 2.8 The Great Hammer Matrix (Locked)
-*The Great Hammer is a two-handed, methodical siege weapon. It has a 0.8 attack speed (the slowest in the game) and a 4.0 block reach. Its implicit quirk is **Armor Sunder** (reducing the enemy's armor points, not durability).*
+*The Great Hammer is a two-handed, methodical siege weapon. It has a 0.8 attack speed (the slowest in the game) and a 4.0-block reach. Its implicit quirk is **Armor Sunder** (reducing the enemy's armor points, not durability). It is the slow, committed, devastating class — no dash, no cleave, no sweep. Every entry below fuses the metal's identity with the Sunder mechanic and the 0.8-speed commitment, rather than restating the class implicit as a "quirk."*
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
 | :--- | :--- | :--- | :--- | :--- |
-| **Diamond** | Mid | Balanced Stats | +Durability | **The Reliable Crusher.** A dependable siege weapon that won't shatter mid-swing. |
-| **Orichalcum** | Late | Armor Sunder (2-10%) | +Armor Toughness | **The Breaker.** The ultimate Builder's siege weapon. A slow, methodical tool that strips away armor points while the user's hidden Toughness exploit keeps them standing. |
-| **Metallurgium** | Endgame | Highest Single-Hit Dmg | +Armor Penetration | **The Warlord's Maul.** The absolute pinnacle of raw crushing force. A single swing deletes armor points and breaks ribs. |
-| **Netherite** | Late | Knockback Resistance | +Armor Toughness | **The Immovable Siege.** You plant your feet, swing the hammer, and nothing can push you back. |
+| **Diamond** | Mid | **Reliable Sunder** — Sunder stacks never decay while the wielder holds the Hammer. The first Sunder application on each target is guaranteed (no miss chance). Sunder persists through knockback, disarm, and damage; only the target's death or a full disengage clears it. | +Durability | **The Reliable Crusher.** The siege that never resets. The enemy's armor points keep eroding as long as the wielder stays committed. |
+| **Orichalcum** | Late | **Toughness-Scaled Sunder** — the Armor Sunder value scales with the wielder's Armor Toughness (+1% Sunder per 2 Toughness points, capped at +25% at full Orichalcum armor). Full Orichalcum armor also grants +1 Sunder stack cap. The Builder's hidden Protection → Toughness exploit becomes an offensive siege stat. | +Armor Toughness | **The Breaker.** The Builder's siege weapon that grows stronger with defensive investment. The more immovable the Builder, the more armor points the Hammer strips. |
+| **Metallurgium** | Endgame | **Colossal Sunder** — a fully charged swing (holding right-click to full charge) applies double Armor Sunder and deals bonus damage equal to the target's current Sunder-stack count. A normal swing applies standard Sunder; the fully-charged hit is the payoff. | +Armor Penetration | **The Warlord's Maul.** The single committed blow that deletes armor points and breaks the target. The charge is the commitment; the Sunder is the reward. |
+| **Netherite** | Late | **Immovable Sunder** — while the wielder is standing still, Sunder cannot be interrupted, the wielder gains +50% knockback resistance, and the Hammer's swing cannot be cancelled by incoming damage. The swing continues through damage and applies Sunder regardless. | +Armor Toughness | **The Immovable Siege.** Plant your feet, swing through the storm, and refuse to be moved. |
+
+**⚠️ Implementation Footnotes (Do Not Dilute):**
+- **Orichalcum vs. Orichalcum Glaive:** The Glaive's *Toughness-Fueled Bleed* scales **Bleed tick damage** with Armor Toughness. The Great Hammer's *Toughness-Scaled Sunder* scales **Armor Sunder value** with Armor Toughness. Both use the same metal stat, but they scale **different class mechanics** (Bleed ticks vs. armor-point reduction). This is consistent metal identity across weapons, not dilution. Orichalcum's identity is "Toughness is the stat that powers the metal's mechanic" — expressed differently on each class.
+- **Diamond vs. Diamond Battle Axe / Scythe:** The Battle Axe and Scythe are **combat weapons** — Diamond's reliability there means "won't break mid-swing." The Great Hammer's *Reliable Sunder* is a **siege-specific fusion** — Sunder stacks never decay and the first hit is guaranteed. Different payoff.
+- **Metallurgium vs. Metallurgium Mace / Scythe:** The Mace's *Colossal* is **highest single-hit damage**; the Scythe's *Warlord's Reaper* is **slow, devastating execute**. The Great Hammer's *Colossal Sunder* is **charged-swing Sunder payoff** — a distinct delivery of "the single committed blow."
+- **Netherite vs. Netherite Halberd / Battle Axe / Scythe:** The Halberd is **Withering Bleed** (anti-heal); the Battle Axe is **Siegebreaker** (dash-cleave immovability); the Scythe is **Executioner** (unstoppable sweeps). The Great Hammer is **Immovable Sunder** — swing-through-damage siege. Different delivery of Netherite's immovability.
+
+**🛑 Rejected (Dilution or Six-Criteria Failure):**
+- **Adamantite** — Armor Shred (durability damage) is already expressed on the Spear, Scythe, Battle Axe, Glaive, and Twinblade. A Great Hammer version would duplicate the shred identity rather than fuse with Sunder.
+- **Osmium** — Knockback Resistance is already the Mace's identity; the Great Hammer's *Immovable Sunder* already covers the "stand still and swing" niche via Netherite. Duplicative.
+- **Banglum / Legendary Banglum** — Explosion is already the Mace, Spear, Battle Axe, Scythe, and Halberd identity. A Great Hammer version would dilute the Sunder focus.
+- **Steel** — Shield-disabling is already expressed on the Spear, Battle Axe, Glaive, Twinblade, and Cutlass. A Great Hammer version would duplicate.
+- **Light Steel** — Dash synergy is already on the Spear and Glaive. The Great Hammer is a stationary siege class; dash contradicts its 0.8-speed commitment.
+- **Durasteel** — Dash Charge is on the Battle Axe, Immovable Bleed is on the Glaive. A Great Hammer version would duplicate either the dash or the immovability.
+- **Kyber** — Void-Touched Bleed is on the Glaive. A Great Hammer version would duplicate the dimension-scaled Bleed identity.
+- **Carmot** — Lifesteal is on the Katana, Scythe, Halberd, and Twinblade (Blood Debt). A Great Hammer version would duplicate sustain.
+- **Palladium** — Heat/Combustion is on the Spear, Katana, Battle Axe, and Scythe. A Great Hammer version would duplicate fire-from-range.
+- **Prometheum** — Poison is on the Rapier; Verdant Bleed is on the Halberd. A Great Hammer version would duplicate the double-DoT identity.
+- **Runite** — Freezing is on the Spear and Rapier; Frostbite Bleed is on the Halberd. A Great Hammer version would duplicate the control identity.
+- **Midas Gold** — Golden Touch is on the Battle Axe and Cutlass; Gilded Bleed is on the Halberd. A Great Hammer version would duplicate the gold-generation identity.
+- **Silver Steel** — Undead Bane is on the Spear, Scythe, Cutlass, Twinblade, and Halberd. A Great Hammer version would duplicate the undead-hunter identity.
+- **Hallowed** — +5 Max Hearts is on the Spear and Halberd. A Great Hammer version would duplicate the absorption/health-tank identity.
+- **Aquarium / Tidesinger** — Aquatic metals; the Great Hammer is a grounded siege weapon. Thematic mismatch.
+- **Mythril, Gold** — High enchantability is on the Spear, Rapier, and Katana. A Great Hammer version would be a stat-stick without a Sunder-specific fusion.
+- **Star Silver, Star Platinum, Celestium** — Aerial mobility metals; the Great Hammer is grounded and committed. Thematic contradiction. Star Platinum also fails Base Stats (max-speed metal on a 0.8-speed class).
 
 ### 2.9 The Cutlass Matrix (Locked)
-*The Cutlass is a fast, slashing weapon with a 1.6 attack speed. Its implicit quirk is **Plunder** (increased chance to drop extra loot).*
+*The Cutlass is a fast, slashing weapon with a 1.6 attack speed and a 3-block reach. Its implicit quirk is **Plunder** (1–3% chance per hit to pull an extra item from the target's loot while the target is still alive; only once per mob). It is the **loot-farming class** — not a duellist weapon, not a Bleed polearm, not a shield-breaker. Every entry below fuses the metal's identity with Plunder or with the fast-slash frequency, rather than adding a generic stat.*
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
 | :--- | :--- | :--- | :--- | :--- |
-| **Bronze** | Early | (None) | +Attack Speed | **The Swashbuckler.** The ultimate early-game farming weapon. |
-| **Silver Steel** | Early | Undead Bane (3x undead, -20% players) + Illegal Enchants | +Looting (Enchant Synergy) | **The Monster Hunter.** Bane of the undead, perfect for farming rare drops. |
-| **Aquarium** | Mid | Amphibious Assassin | +Attack Speed | **The Sea Raider.** A fast, brutal blade for clearing Drowned. |
-| **Steel** | Mid | Shield-Disabling | +Armor Penetration | **The Naval Boarder.** Fast blade that breaks shields and slices armor. |
-| **Gold** | Mid | High Enchantability | +Attack Speed | **The Wealthy Duelist.** Fast, gleaming, procs Looting III instantly. |
-| **Diamond** | Mid | Balanced Stats | +Durability | **The Pragmatic Grinder.** A reliable, long-lasting farming tool. |
-| **Midas Gold** | Late | Golden Touch (Drops Gold) | +Luck | **The Pirate King.** Plunder + Golden Touch = turning enemies into piles of gold. |
+| **Bronze** | Early | (None — learner class) | +Attack Speed | **The Swashbuckler.** Teaches the fast-slash rhythm and the once-per-mob Plunder timing. No fusion; Bronze is the baseline exception. |
+| **Silver Steel** | Early | **Undead Bane + Illegal Enchants** (3x undead damage, -20% player damage; Sharpness V + Smite V legal) — Plunder pulls from undead loot tables | +Looting (Enchant Synergy) | **The Monster Hunter.** The undead loot grinder. Plunder works on undead; illegal enchants reward frequency. |
+| **Aquarium** | Mid | **Tidewrought Plunder** — Plunder procs on aquatic or water-touched mobs have doubled chance and pull from an aquatic loot table (fish, prismarine, coral). While submerged, Plunder also applies Brief Glowing to the target. | +Attack Speed | **The Sea Raider.** Water-specific loot tool. Distinct from Aquarium's Rapier (amphibious precision) and Twinblade (aerial water control). |
+| **Steel** | Mid | **Shield-Sunder Plunder** — Plunder procs on a shield-blocked hit ignore the shield and disable it for 2s. If the target has no shield, Plunder chance is tripled against armored mobs. | +Armor Penetration | **The Naval Boarder.** Loot tool for shielded targets. Steel's shield-disabling identity, expressed as a Plunder trigger rather than a jab or cleave. |
+| **Gold** | Mid | **Gilded Plunder** — Plunder pulls from a higher-tier loot table (more enchanted books, gold ingots, rare drops) but only while the wielder is at full health. If damaged, Plunder reverts to the normal table. | +Attack Speed | **The Wealthy Duelist.** Risk-reward loot-tier upgrade. Distinct from Gold's Rapier/Katana (enchantment duelist). |
+| **Diamond** | Mid | **Reliable Plunder** — Plunder cannot fail on the first hit against a new mob (the once-per-mob Plunder is guaranteed, not 1–3%). After that, it reverts to the normal chance. | +Durability | **The Pragmatic Grinder.** Consistent farming tool. Guaranteed first-hit payout, then normal Plunder. |
+| **Midas Gold** | Late | **Gilded Plunder** — Plunder always pulls gold-related items (gold ingots, nuggets, gold armor/weapons), scaled by Luck. Against players, Plunder pulls from their inventory instead of their loot table (once per player per fight). | +Luck | **The Pirate King.** Plunder is the gold generator. Distinct from Midas Gold Battle Axe (dash-cleave gold) and Halberd (Gilded Bleed). |
 
-### 2.10 The Gauntlets Matrix (Locked)
-*The Gauntlets are the ultimate close-quarters, dual-wieldable weapon. They have the shortest reach (2.0 blocks) and the lowest base damage per hit, but they attack incredibly fast and proc quirks constantly.*
+**⚠️ Implementation Footnotes (Do Not Dilute):**
+- **Bronze** — No fusion. Bronze teaches the fast-slash rhythm and the once-per-mob Plunder timing. It is the entry-level Cutlass.
+- **Silver Steel** — The Scythe is an execute horde-clearer; the Spear is a cleansing poke; the Twinblade is mass-cleanse on 3+ hits; the Halberd is anti-undead Bleed. The Cutlass is **undead Plunder + illegal enchants** — a distinct loot-focused identity.
+- **Aquarium** — The Rapier is an amphibious duelist; the Twinblade is an aerial water control weapon. The Cutlass is a **water-specific Plunder tool** — a different delivery of Aquarium's identity.
+- **Steel** — The Spear disables shields on a jab; the Battle Axe disables on a dash-cleave; the Twinblade disables in a spin. The Cutlass is **Plunder-triggered shield-sunder** — a distinct trigger.
+- **Gold** — The Rapier/Katana are fast **enchantment duelist** weapons. The Cutlass is a **loot-tier upgrade tool** — different payoff.
+- **Diamond** — The Battle Axe/Scythe/Great Hammer are **combat weapons**. The Cutlass is a **guaranteed-first-Plunder farming tool** — different role.
+- **Midas Gold** — The Battle Axe is **dash-cleave gold**; the Halberd is **Bleed-marked gold**. The Cutlass is **Plunder gold** — a distinct delivery.
 
-| Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
-| :--- | :--- | :--- | :--- | :--- |
-| **Bronze** | Early | (None) | +Attack Speed | **The Pugilist.** The accessible, fast-hitting entry point for brawlers. |
-| **Silver Steel** | Early | Consecrated Knuckles (10% chance per hit on undead to cleanse one debuff; every 4th consecutive hit on same undead triggers Smite burst, 2s cooldown) | +Attack Speed | **The Purifying Fists.** Fastest single-target undead DPS; illegal enchants reward frequency. |
-| **Midas Gold** | Mid | Golden Touch (Drops Gold) | +Luck | **The Golden Puncher.** Beat mobs to death and watch gold ingots pop out like a piñata. |
-| **Carmot** | Mid | Lifesteal | +Attack Speed | **The Vampire Monk.** 4-5 hits per second means Lifesteal procs constantly. Practically unkillable in melee. |
-| **Star Platinum** | Endgame | Stellar Swiftness | +Crit Chance | **The Celestial Blur.** A literal blur of fists. Unmatched speed and crits. |
-| **Netherite** | Late | Knockback Resistance | +Durability | **The Slugger.** Ensures you don't get knocked away while throwing your combo. |
+**🛑 Rejected (Dilution or Six-Criteria Failure):**
+- **Adamantite** — Armor Shred is already expressed on the Spear, Scythe, Battle Axe, Glaive, and Twinblade. A Cutlass version would duplicate shred rather than fuse with Plunder.
+- **Carmot** — Lifesteal is already expressed on the Katana, Scythe, Halberd, and Gauntlets. A Cutlass version would duplicate sustain.
+- **Palladium** — Heat/Combustion is already expressed on the Spear, Katana, Battle Axe, and Scythe. A Cutlass version would duplicate fire-from-range.
+- **Banglum / Legendary Banglum** — Explosion is already expressed on the Mace, Spear, Battle Axe, Scythe, and Halberd. A Cutlass version would dilute the Plunder focus.
+- **Osmium, Light Steel, Durasteel, Kyber, Orichalcum** — their Bleed or shield fusions are already on the Glaive, Twinblade, and Halberd. A Cutlass version would duplicate those fusions.
+- **Prometheum, Runite, Netherite, Hallowed, Star Silver, Star Platinum, Celestium, Mythril** — their Poison, Freezing, Withering, Absorption, Aerial, Speed, Spatial, or Enchantment fusions are already expressed on other weapons. A Cutlass version would be a second expression of the same niche.
+- **Reserve:** **Kyber** — if a future expansion needs a "Plunder + Bleed" hybrid, Kyber is the reserve pick, but it currently carries the Glaive's Void-Touched Bleed.
 
-### 2.11 The Twinblade Matrix (Locked)
+### 2.10 The Twinblade Matrix (Locked)
 *The Twinblade is a fast, double-ended spinning weapon. It has a 2.0 attack speed and a 3.5-block reach. Its implicit quirk is **attack-speed-on-hit** (5–25% chance per hit to gain attack speed), and its spin attack targets entities from all angles. It is the **momentum blender** of the weapon classes — every entry below fuses the metal's identity with the spin and the tempo-stacking loop.*
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
@@ -190,7 +221,7 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 - **Aquarium / Tidesinger** — aquatic metals; the Twinblade is a grounded spin blender. Thematic mismatch.
 - **Celestium** — Tier 4 spatial mobility; its identity is precision dueling (Rapier) and Elytra synergy, not a grounded spinning blender. It would also risk the Reach/Speed geometry.
 - **Bosnian/other metals** — no distinct fusion proposed; excluded to keep the matrix identity-clean.
-### 2.12 The Glaive Matrix (Locked)
+### 2.11 The Glaive Matrix (Locked)
 *The Glaive is a reach attrition weapon (roughly 3.5 blocks). Its implicit quirk is **Bleed** (10–60% chance on hit; stacks up to 10 times and deals damage every second). It is not a burst finisher — it is a weapon of patient pressure, sustained stacking, and holding a line.*
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |
@@ -205,7 +236,7 @@ Every single metal, alloy, and rare drop in the game is guaranteed a **Vanilla S
 
 *(Note: **Netherite was rejected** for the Glaive. A fire-based Bleed quirk that bypasses Fire Resistance would duplicate **Palladium's Heat/Combustion** identity, failing Technical Resonance. Palladium, Prometheum, Carmot, Runite, Aquarium/Tidesinger, Silver Steel, Midas Gold, Star Silver, Star Platinum, Celestium, Mythril, and Banglum/Legendary Banglum also failed one or more of the Six-Criterion Filter checks. Mythril remains a reserve pick for an "enchanter's bleed" if the matrix ever needs one.)*
 
-### 2.13 The Halberd Matrix (Locked)
+### 2.12 The Halberd Matrix (Locked)
 *The Halberd is the longest-reach Bleed weapon. It has a 4.5-block reach, a 1.2 attack speed, and is two-handed. Its implicit quirk is **Bleed** (10–60% chance on hit; stacks up to 10 times and ticks every second). It is a max-range attrition weapon: stand at the edge of the fight, stack Bleed, and let time do the work.*
 
 | Metal | Tier | Primary Quirk | Secondary Base Stat | Thematic / Technical Role |

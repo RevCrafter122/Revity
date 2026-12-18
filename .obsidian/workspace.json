@@ -35,7 +35,8 @@
               "title": "weapon matrix criteria"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -213,10 +214,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0a6a122ba627969b",
+  "active": "3bc0c96f0a8fd5d4",
   "lastOpenFiles": [
-    "weapon matrix criteria.md",
     "weapon matrix.md",
+    "weapon matrix criteria.md",
     "resource pack prompt.md",
     "Shield Prompt.md",
     "RevCraft Architecture.md",

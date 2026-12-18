@@ -68,6 +68,7 @@ Simply Swords provides the **class implicit** (Bleed, Plunder, Armor Sunder, etc
 *   **Rejection is only valid if:**
     - The fused quirk fails **Criterion 1 (Thematic)**, **Criterion 2 (Philosophic)**, **Criterion 3 (Technical)**, or **Criterion 4 (Base Stats & Geometry)**.
     - The fused quirk **dilutes** the metal's existing identity on another weapon (e.g., "second fire-from-range fusion" or "second generic bleed").
+- **The Enhancement Principle (No Weakening):** A fused quirk must be **additive**, never subtractive. If a proposed fusion removes or gates the metal's innate quirk, or reduces the weapon class's baseline function below what the class implicit already provides, the fusion is **rejected**. Instead, introduce a custom fused quirk that **enhances** the weapon's existing abilities — preserving the class implicit and the metal's innate quirk in full, while adding new value that still passes Criteria 1–5. Weakening a weapon to fit a "thematic" fusion is a design-layer failure, not a feature.
 
 **Example (Pass):** The **Midas Gold Halberd**. Golden Touch does not "exist" on a Halberd until it is fused with Bleed → **Gilded Bleed** (Bleed-marked kills drop extra gold). The fusion passes all five criteria.
 **Example (Fail):** The **Palladium Halberd**. Fusing Heat/Combustion with Bleed from 4.5 blocks would duplicate the **Spear's** "fire from range" identity and dilute it. The fusion fails the Dilution Test.
