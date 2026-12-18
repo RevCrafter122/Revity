@@ -64,14 +64,16 @@ This is the ultimate mathematical filter. A weapon is a delivery system for stat
 Simply Swords provides the **class implicit** (Bleed, Plunder, Armor Sunder, etc.). RevCraft provides the **metal quirk**. Neither exists "pre-fused" — the two are combined into a **fused quirk** at the design layer, and that fusion is what gets evaluated.
 
 *   **The Fusion Principle:** Every metal/weapon combination produces a fused quirk that is unique to that pairing. The question is never "does this metal's existing quirk already fit this weapon?" — it is "does the fusion of the metal's identity with the weapon's class identity produce a quirk that passes Criteria 1–5?"
+*   **The Enhancement Principle (No Weakening):** A fused quirk must be **additive**, never subtractive. If a proposed fusion removes or gates the metal's innate quirk, or reduces the weapon class's baseline function below what the class implicit already provides, the fusion is **rejected**. Instead, introduce a custom fused quirk that **enhances** the weapon's existing abilities — preserving the class implicit and the metal's innate quirk in full, while adding new value that still passes Criteria 1–5. Weakening a weapon to fit a "thematic" fusion is a design-layer failure, not a feature.
 *   **The Dilution Test:** A fusion fails if it blurs or duplicates an identity the metal already expresses on another weapon, or if it collapses two metals' fusions into the same mechanical space. A fusion that dilutes the metal's own roster or another metal's niche is rejected even if it is technically functional.
 *   **Rejection is only valid if:**
     - The fused quirk fails **Criterion 1 (Thematic)**, **Criterion 2 (Philosophic)**, **Criterion 3 (Technical)**, or **Criterion 4 (Base Stats & Geometry)**.
     - The fused quirk **dilutes** the metal's existing identity on another weapon (e.g., "second fire-from-range fusion" or "second generic bleed").
-- **The Enhancement Principle (No Weakening):** A fused quirk must be **additive**, never subtractive. If a proposed fusion removes or gates the metal's innate quirk, or reduces the weapon class's baseline function below what the class implicit already provides, the fusion is **rejected**. Instead, introduce a custom fused quirk that **enhances** the weapon's existing abilities — preserving the class implicit and the metal's innate quirk in full, while adding new value that still passes Criteria 1–5. Weakening a weapon to fit a "thematic" fusion is a design-layer failure, not a feature.
+    - The fused quirk **weakens** the weapon below its baseline (fails the Enhancement Principle).
 
 **Example (Pass):** The **Midas Gold Halberd**. Golden Touch does not "exist" on a Halberd until it is fused with Bleed → **Gilded Bleed** (Bleed-marked kills drop extra gold). The fusion passes all five criteria.
 **Example (Fail):** The **Palladium Halberd**. Fusing Heat/Combustion with Bleed from 4.5 blocks would duplicate the **Spear's** "fire from range" identity and dilute it. The fusion fails the Dilution Test.
+**Example (Fail — Enhancement Principle):** Replacing a metal's Lifesteal on spin hits with a "stored healing" mechanic that only cashes out on the finisher. That gates the metal's baseline sustain behind a condition. The fusion weakens the weapon and is rejected; the corrected version keeps Lifesteal on every hit and **adds** the stored-healing bonus on top.
 
 ---
 **Conclusion:** 
