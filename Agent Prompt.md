@@ -22,7 +22,7 @@ Scan my entire source tree (`src/main/java/com/haimkashif/revcraft/` and `src/cl
 
 ### Phase 3: Generate the Architectural Document (Do this third)
 
-Based on your analysis, output the contents of the `REVCRAFT_ARCHITECTURE.md` file directly in the chat. I will review it, add my 150+ mod list to it, and save it to the project root.
+Based on your analysis, output the contents of the `RevCraft Architecture.md` (already present as a base template to analyse and edit) file directly in the chat. I will review it, add my 150+ mod list to it, and save it to the project root.
 
 Your output must include:
 
