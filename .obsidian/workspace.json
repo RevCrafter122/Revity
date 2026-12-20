@@ -49,7 +49,8 @@
               "title": "Metals & Stuff"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -227,14 +228,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b3eb49291f1ea78f",
+  "active": "93a6641c507b7228",
   "lastOpenFiles": [
+    "Agent Prompt.md",
     "Weapon Matrix.md",
     "Metals & Stuff.md",
     "Resource Pack Prompt.md",
     "README.md",
     "Animation Revamp Prompt.md",
-    "Agent Prompt.md",
     "RevCraft Architecture.md",
     "Shield Prompt.md",
     "Weapon Matrix Criteria.md"
