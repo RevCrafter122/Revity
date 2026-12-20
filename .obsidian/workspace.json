@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "weapon matrix.md",
+                "file": "Weapon Matrix.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "weapon matrix"
+              "title": "Weapon Matrix"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Shield Prompt.md",
+                "file": "Resource Pack Prompt.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Shield Prompt"
+              "title": "Resource Pack Prompt"
             }
           },
           {
@@ -49,8 +49,7 @@
               "title": "Metals & Stuff"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -228,15 +227,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3bc0c96f0a8fd5d4",
+  "active": "b3eb49291f1ea78f",
   "lastOpenFiles": [
     "Metals & Stuff.md",
-    "Shield Prompt.md",
-    "weapon matrix.md",
-    "weapon matrix criteria.md",
-    "resource pack prompt.md",
-    "RevCraft Architecture.md",
+    "Resource Pack Prompt.md",
+    "Weapon Matrix.md",
+    "README.md",
     "Animation Revamp Prompt.md",
-    "Agent Prompt.md"
+    "Agent Prompt.md",
+    "RevCraft Architecture.md",
+    "Shield Prompt.md",
+    "Weapon Matrix Criteria.md"
   ]
 }
