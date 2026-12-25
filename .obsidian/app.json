@@ -1,1 +1,5 @@
-{}
+{
+  "showInlineTitle": true,
+  "spellcheck": false,
+  "promptDelete": false
+}

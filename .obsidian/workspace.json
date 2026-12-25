@@ -41,16 +41,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Metals & Stuff.md",
+                "file": "Weapon Matrix.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Metals & Stuff"
+              "title": "Weapon Matrix"
+            }
+          },
+          {
+            "id": "a7f3dfd3866bc7dc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RevCraft Architecture.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "RevCraft Architecture"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -228,15 +242,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "93a6641c507b7228",
+  "active": "a7f3dfd3866bc7dc",
   "lastOpenFiles": [
-    "Agent Prompt.md",
-    "Weapon Matrix.md",
     "Metals & Stuff.md",
+    "RevCraft Architecture.md",
+    "Armor & Tools Matrix.md",
+    "Weapon Matrix.md",
+    "Agent Prompt.md",
     "Resource Pack Prompt.md",
     "README.md",
     "Animation Revamp Prompt.md",
-    "RevCraft Architecture.md",
     "Shield Prompt.md",
     "Weapon Matrix Criteria.md"
   ]
