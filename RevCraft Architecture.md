@@ -224,6 +224,7 @@ These are **design constraints, not code**. They must be respected by any implem
 - Shield Lib
 - Shulker Box Tooltip
 - Simple Homing XP
+- Simply Swords
 - Smooth Boot
 - Sodium
 - Sodium Extra

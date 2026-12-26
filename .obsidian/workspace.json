@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Weapon Matrix.md",
+                "file": "RevCraft Architecture.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Weapon Matrix"
+              "title": "RevCraft Architecture"
             }
           },
           {
@@ -221,8 +221,8 @@
   },
   "active": "32febc8961564997",
   "lastOpenFiles": [
-    "Custom Mechanics.md",
     "Weapon Matrix.md",
+    "Custom Mechanics.md",
     "Agent Prompt.md",
     "Animation Revamp Prompt.md",
     "RevCraft Architecture.md",
