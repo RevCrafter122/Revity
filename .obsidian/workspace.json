@@ -15,7 +15,10 @@
               "state": {
                 "file": "Weapon Matrix.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Weapon Matrix"
@@ -29,14 +32,16 @@
               "state": {
                 "file": "Custom Mechanics.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Custom Mechanics"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -214,10 +219,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c73e02da21e2ae4c",
+  "active": "32febc8961564997",
   "lastOpenFiles": [
-    "Weapon Matrix.md",
     "Custom Mechanics.md",
+    "Weapon Matrix.md",
     "Agent Prompt.md",
     "Animation Revamp Prompt.md",
     "RevCraft Architecture.md",
