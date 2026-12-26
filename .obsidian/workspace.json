@@ -25,6 +25,23 @@
             }
           },
           {
+            "id": "03bb02ae5ade4ebe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Custom Mechanics.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Custom Mechanics"
+            }
+          },
+          {
             "id": "c73e02da21e2ae4c",
             "type": "leaf",
             "state": {
@@ -41,7 +58,8 @@
               "title": "Custom Mechanics"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -219,13 +237,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "32febc8961564997",
+  "active": "03bb02ae5ade4ebe",
   "lastOpenFiles": [
     "Weapon Matrix.md",
+    "RevCraft Architecture.md",
     "Custom Mechanics.md",
     "Agent Prompt.md",
     "Animation Revamp Prompt.md",
-    "RevCraft Architecture.md",
     "Metals & Stuff.md",
     "Armor & Tools Matrix.md",
     "Resource Pack Prompt.md",
